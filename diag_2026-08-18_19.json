@@ -1,0 +1,78 @@
+{
+  "url": "/registros-de-conteudos-por-disciplina/novo",
+  "titulo": "Registros de conteúdos por componente curricular",
+  "form_id": "new_discipline_content_record",
+  "disciplina_input_tag": "INPUT",
+  "disciplina_input_type": "hidden",
+  "disciplina_valor": "",
+  "disciplina_select2_val": "",
+  "disciplina_select2_texto": "",
+  "window_state_discipline": {
+    "id": 18,
+    "description": "Arte (EJAI)"
+  },
+  "data_valor": "18/08/2026",
+  "atividade_tamanho": 0,
+  "lista_existe": true,
+  "itens_em_contents_list": [],
+  "ids_esperados": [
+    130499
+  ],
+  "status_alvos": [
+    {
+      "id": 130499,
+      "existe": false,
+      "visivel": false,
+      "tem_input": false,
+      "checked": false,
+      "texto": null
+    }
+  ],
+  "checkboxes_marcados": [],
+  "mensagens_validacao": [],
+  "erros_console_js": [],
+  "chamadas_rede_recentes": [
+    {
+      "metodo": "GET",
+      "tipo": "document",
+      "url": "/registros-de-conteudos-por-disciplina/novo",
+      "status": 200,
+      "amostra": null
+    },
+    {
+      "metodo": "GET",
+      "tipo": "xhr",
+      "url": "/conteudos.json?classroom_id=743&discipline_id=19&date=26%2F10%2F2026&fetch_for_discipline_records=true",
+      "status": 200,
+      "amostra": "{\"contents\":[{\"id\":130499,\"description\":\"Princípios éticos básicos compartilhados por diferentes tradições\"},{\"id\":130500,\"description\":\"A Declaração Universal dos Direitos Humanos no cotidiano.\"}]}"
+    },
+    {
+      "metodo": "GET",
+      "tipo": "xhr",
+      "url": "/conteudos.json?classroom_id=743&discipline_id=19&date=26%2F10%2F2026&fetch_for_discipline_records=true",
+      "status": 200,
+      "amostra": "{\"contents\":[{\"id\":130499,\"description\":\"Princípios éticos básicos compartilhados por diferentes tradições\"},{\"id\":130500,\"description\":\"A Declaração Universal dos Direitos Humanos no cotidiano.\"}]}"
+    },
+    {
+      "metodo": "GET",
+      "tipo": "xhr",
+      "url": "/conteudos.json?classroom_id=743&discipline_id=19&date=18%2F08%2F2026&fetch_for_discipline_records=true",
+      "status": 200,
+      "amostra": "{\"contents\":[{\"id\":130499,\"description\":\"Princípios éticos básicos compartilhados por diferentes tradições\"},{\"id\":130500,\"description\":\"A Declaração Universal dos Direitos Humanos no cotidiano.\"}]}"
+    },
+    {
+      "metodo": "GET",
+      "tipo": "xhr",
+      "url": "/conteudos.json?classroom_id=743&discipline_id=19&date=18%2F08%2F2026&fetch_for_discipline_records=true",
+      "status": 200,
+      "amostra": "{\"contents\":[{\"id\":130499,\"description\":\"Princípios éticos básicos compartilhados por diferentes tradições\"},{\"id\":130500,\"description\":\"A Declaração Universal dos Direitos Humanos no cotidiano.\"}]}"
+    },
+    {
+      "metodo": "GET",
+      "tipo": "xhr",
+      "url": "/disciplinas.json?classroom_id=743",
+      "status": 200,
+      "amostra": "[{\"id\":13,\"description\":\"Língua Portuguesa (EJAI)\",\"to_s\":\"Língua Portuguesa (EJAI)\",\"sequence\":99999,\"knowledge_area_description\":\"Língua Portuguesa (EJAI)\",\"knowledge_area_sequence\":99999},{\"id\":14,\"description\":\"Matemática (EJAI)\",\"to_s\""
+    }
+  ]
+}

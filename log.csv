@@ -1,0 +1,171 @@
+data;disciplina;status;detalhe
+18/08/2026;Ensino Religioso;ERRO;"Page.wait_for_selector: Timeout 12000ms exceeded.
+Call log:
+  - waiting for locator(""#content_record_130499"") to be visible
+"
+18/08/2026;Ensino Religioso;ERRO;"Page.wait_for_selector: Timeout 12000ms exceeded.
+Call log:
+  - waiting for locator(""#content_record_130499"") to be visible
+"
+18/08/2026;Ensino Religioso;ERRO;"Page.wait_for_selector: Timeout 12000ms exceeded.
+Call log:
+  - waiting for locator(""#content_record_130499"") to be visible
+"
+18/08/2026;Geografia;ERRO;"Page.wait_for_selector: Timeout 12000ms exceeded.
+Call log:
+  - waiting for locator(""#content_record_130491"") to be visible
+"
+18/08/2026;Ensino Religioso;ERRO;"lista de conteúdos não carregou para a disciplina Ensino Religioso (ID 19); erro original: Page.wait_for_selector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator(""#content_record_130499"")
+; diagnóstico: {""falha_ao_obter_diagnostico"": ""Page.evaluate: TypeError: Cannot read properties of undefined (reading 'length')\n    at eval (eval at evaluate (:370:30), <anonymous>:10:58)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)""}"
+18/08/2026;Geografia;ERRO;"lista de conteúdos não carregou para a disciplina Geografia (ID 17); erro original: Page.wait_for_selector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator(""#content_record_130491"")
+; diagnóstico: {""falha_ao_obter_diagnostico"": ""Page.evaluate: TypeError: Cannot read properties of undefined (reading 'length')\n    at eval (eval at evaluate (:370:30), <anonymous>:10:58)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)""}"
+18/08/2026;Ensino Religioso;ERRO;"lista de conteúdos não carregou para a disciplina Ensino Religioso (ID 19); erro original: Page.wait_for_selector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator(""#content_record_130499"")
+; diagnóstico: {""falha_ao_obter_diagnostico"": ""Page.evaluate: TypeError: Cannot read properties of undefined (reading 'length')\n    at eval (eval at evaluate (:370:30), <anonymous>:10:58)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)""}"
+18/08/2026;Geografia;ERRO;"lista de conteúdos não carregou para a disciplina Geografia (ID 17); erro original: Page.wait_for_selector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator(""#content_record_130491"")
+; diagnóstico: {""falha_ao_obter_diagnostico"": ""Page.evaluate: TypeError: Cannot read properties of undefined (reading 'length')\n    at eval (eval at evaluate (:370:30), <anonymous>:10:58)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)""}"
+18/08/2026;Ensino Religioso;ERRO;"lista de conteúdos não carregou para a disciplina Ensino Religioso (ID 19) em 18/08/2026; diagnóstico salvo em diag_2026-08-18_19.json; detalhe: {""url"": ""/registros-de-conteudos-por-disciplina/novo"", ""titulo"": ""Registros de conteúdos por componente curricular"", ""form_id"": ""new_discipline_content_record"", ""disciplina_input_tag"": ""INPUT"", ""disciplina_input_type"": ""hidden"", ""disciplina_valor"": """", ""disciplina_select2_val"": """", ""disciplina_select2_texto"": """", ""window_state_discipline"": {""id"": 18, ""description"": ""Arte (EJAI)""}, ""data_valor"": ""18/08/2026"", ""atividade_tamanho"": 0, ""lista_existe"": true, ""itens_em_contents_list"": [], ""ids_esperados"": [130499], ""status_alvos"": [{""id"": 130499, ""existe"": false, ""visivel"": false, ""tem_input"": false, ""checked"": false, ""texto"": null}], ""checkboxes_marcados"": [], ""mensagens_validacao"": [], ""erros_console_js"": [], ""chamadas_rede_recentes"": [{""metodo"": ""GET"", ""tipo"": ""document"", ""url"": ""/registros-de-conteudos-por-disciplina/novo"", ""status"": 200, ""amostra"": null}, {""metodo"": ""GET"", ""tipo"": ""xhr"", ""url"": ""/conteudos.json?classroom_id=743&discipline_id=19&date=26%2F10%2F2026&fetch_for_discipline_records=true"", ""status"": 200, ""amostra"": ""{\""contents\"":[{\""id\"":130499,\""description\"":\""Princípios éticos básicos compartilhados por diferentes tradições\""},{\""id\"":130500,\""description\"":\""A Declaração Universal dos Direitos Humanos no cotidiano.\""}]}""}, {""metodo"": ""GET"", ""tipo"": ""xhr"", ""url"": ""/conteudos.json?classroom_id=743&discipline_id=19&date=26%2F10%2F2026&fetch_for_discipline_records=true"", ""status"": 200, ""amostra"": ""{\""contents\"":[{\""id\"":130499,\""description\"":\""Princípios éticos básicos compartilhados por diferentes tradições\""},{\""id\"":130500,\""description\"":\""A Declaração Universal dos Direitos Humanos no cotidiano.\""}]}""}, {""metodo"": ""GET"", ""tipo"": ""xhr"", ""url"": ""/conteudos.json?classroom_id=743&discipline_id=19&date=18%2F08%2F2026&fetch_for_discipline_records=true"", ""status"": 200, ""amostra"": ""{\""contents\"":[{\""id\"":130499,\""description\"":\""Princípios éticos básicos compartilhados por diferentes tradições\""},{\""id\"":130500,\""description\"":\""A Declaração Universal dos Direitos Humanos no cotidiano.\""}]}""}, {""metodo"": ""GET"", ""tipo"": ""xhr"", ""url"": ""/conteudos.json?classroom_id=743&discipline_id=19&date=18%2F08%2F2026&fetch_for_discipline_records=true"", ""status"": 200, ""amostra"": ""{\""contents\"":[{\""id\"":130499,\""description\"":\""Princípios éticos básicos compartilhados por diferentes tradições\""},{\""id\"":130500,\""description\"":\""A Declaração Universal dos Direitos Humanos no cotidiano.\""}]}""}, {""metodo"": ""GET"", ""tipo"": ""xhr"", ""url"": ""/disciplinas.json?classroom_id=743"", ""status"": 200, ""amostra"": ""[{\""id\"":13,\""description\"":\""Língua Portuguesa (EJAI)\"",\""to_s\"":\""Língua Portuguesa (EJAI)\"",\""sequence\"":99999,\""knowledge_area_description\"":\""Língua Portuguesa (EJAI)\"",\""knowledge_area_sequence\"":99999},{\""id\"":14,\""description\"":\""Matemática (EJAI)\"",\""to_s\""""}]}"
+18/08/2026;Ensino Religioso;OK;
+18/08/2026;Ensino Religioso;PULADO;já existe
+18/08/2026;Geografia;OK;
+18/08/2026;Língua Portuguesa;OK;
+18/08/2026;Ensino Religioso;PULADO;já existe
+18/08/2026;Geografia;PULADO;já existe
+18/08/2026;Língua Portuguesa;PULADO;já existe
+19/08/2026;Ciências;OK;
+19/08/2026;História;OK;
+20/08/2026;Filosofia;OK;
+20/08/2026;História;OK;
+20/08/2026;Matemática;OK;
+21/08/2026;Arte;OK;
+21/08/2026;Ciências;OK;
+21/08/2026;Ensino Religioso;OK;
+21/08/2026;Geografia;OK;
+24/08/2026;Língua Portuguesa;OK;
+24/08/2026;Matemática;OK;
+25/08/2026;Ensino Religioso;OK;
+25/08/2026;Geografia;OK;
+25/08/2026;Língua Portuguesa;OK;
+26/08/2026;Ciências;OK;
+26/08/2026;História;OK;
+27/08/2026;Filosofia;OK;
+27/08/2026;História;OK;
+27/08/2026;Matemática;OK;
+28/08/2026;Arte;OK;
+28/08/2026;Ciências;OK;
+28/08/2026;Ensino Religioso;OK;
+28/08/2026;Geografia;OK;
+31/08/2026;Língua Portuguesa;OK;
+31/08/2026;Matemática;OK;
+01/09/2026;Ensino Religioso;OK;
+01/09/2026;Geografia;OK;
+01/09/2026;Língua Portuguesa;OK;
+02/09/2026;Ciências;OK;
+02/09/2026;História;OK;
+03/09/2026;Filosofia;OK;
+03/09/2026;História;OK;
+03/09/2026;Matemática;OK;
+04/09/2026;Arte;OK;
+04/09/2026;Ciências;OK;
+04/09/2026;Ensino Religioso;OK;
+04/09/2026;Geografia;OK;
+08/09/2026;Ensino Religioso;OK;
+08/09/2026;Geografia;OK;
+08/09/2026;Língua Portuguesa;OK;
+09/09/2026;Ciências;OK;
+09/09/2026;História;OK;
+10/09/2026;Filosofia;OK;
+10/09/2026;História;OK;
+10/09/2026;Matemática;OK;
+11/09/2026;Arte;OK;
+11/09/2026;Ciências;OK;
+11/09/2026;Ensino Religioso;OK;
+11/09/2026;Geografia;OK;
+14/09/2026;Língua Portuguesa;OK;
+14/09/2026;Matemática;OK;
+15/09/2026;Ensino Religioso;OK;
+15/09/2026;Geografia;OK;
+15/09/2026;Língua Portuguesa;OK;
+16/09/2026;Ciências;OK;
+16/09/2026;História;OK;
+17/09/2026;Filosofia;OK;
+17/09/2026;História;OK;
+17/09/2026;Matemática;OK;
+18/09/2026;Arte;OK;
+18/09/2026;Ciências;OK;
+18/09/2026;Ensino Religioso;OK;
+18/09/2026;Geografia;OK;
+21/09/2026;Língua Portuguesa;OK;
+21/09/2026;Matemática;OK;
+22/09/2026;Ensino Religioso;OK;
+22/09/2026;Geografia;OK;
+22/09/2026;Língua Portuguesa;OK;
+23/09/2026;Ciências;OK;
+23/09/2026;História;OK;
+24/09/2026;Filosofia;OK;
+24/09/2026;História;OK;
+24/09/2026;Matemática;OK;
+25/09/2026;Arte;OK;
+25/09/2026;Ciências;OK;
+25/09/2026;Ensino Religioso;OK;
+25/09/2026;Geografia;OK;
+28/09/2026;Língua Portuguesa;OK;
+28/09/2026;Matemática;OK;
+29/09/2026;Ensino Religioso;OK;
+29/09/2026;Geografia;OK;
+29/09/2026;Língua Portuguesa;OK;
+30/09/2026;Ciências;OK;
+30/09/2026;História;OK;
+01/10/2026;Filosofia;OK;
+01/10/2026;História;OK;
+01/10/2026;Matemática;OK;
+02/10/2026;Arte;OK;
+02/10/2026;Ciências;OK;
+02/10/2026;Ensino Religioso;OK;
+02/10/2026;Geografia;OK;
+05/10/2026;Língua Portuguesa;OK;
+05/10/2026;Matemática;OK;
+06/10/2026;Ensino Religioso;OK;
+06/10/2026;Geografia;OK;
+06/10/2026;Língua Portuguesa;OK;
+07/10/2026;Ciências;OK;
+07/10/2026;História;OK;
+08/10/2026;Filosofia;OK;
+08/10/2026;História;OK;
+08/10/2026;Matemática;OK;
+09/10/2026;Arte;OK;
+09/10/2026;Ciências;OK;
+09/10/2026;Ensino Religioso;OK;
+09/10/2026;Geografia;OK;
+14/10/2026;Ciências;OK;
+14/10/2026;História;OK;
+15/10/2026;Filosofia;OK;
+15/10/2026;História;OK;
+15/10/2026;Matemática;OK;
+16/10/2026;Arte;OK;
+16/10/2026;Ciências;OK;
+16/10/2026;Ensino Religioso;OK;
+16/10/2026;Geografia;OK;
+19/10/2026;Língua Portuguesa;OK;
+19/10/2026;Matemática;OK;
+20/10/2026;Ensino Religioso;OK;
+20/10/2026;Geografia;OK;
+20/10/2026;Língua Portuguesa;OK;
+21/10/2026;Ciências;OK;
+21/10/2026;História;OK;
+22/10/2026;Filosofia;OK;
+22/10/2026;História;OK;
+22/10/2026;Matemática;OK;
+23/10/2026;Arte;OK;
+23/10/2026;Ciências;OK;
+23/10/2026;Ensino Religioso;OK;
+23/10/2026;Geografia;OK;
+26/10/2026;Língua Portuguesa;OK;
+26/10/2026;Matemática;OK;

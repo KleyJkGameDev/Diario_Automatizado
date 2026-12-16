@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <title>Frequência: Educação Infantil, AEE, Educar e Sábado Letivo</title>
+      <script>
+    dataLayer = [{
+      'user_id': 1608,
+      'user_name': 'ITACIANE DA COSTA',
+      'user_email': 'itacianerocha5@gmail.com',
+      'user_role': 'teacher',
+      'user_created_at': 1771776079,
+      'student_api_code': 0
+    }];
+  </script>
+
+    <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','');</script>
+<!-- End Google Tag Manager -->
+
+    <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Language" content="pt-br">
+
+<meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="wLr7EbttyDbRIThSRyk9KcGZDECIA7PTkodcRbnu9pXooJO5Upar5PDg1KAiV61lQsUL6NmBBPPVH9mAH13H6A==" />
+
+<!-- Le HTML5 shim, for IE6-8 support of HTML elements -->
+<!--[if lt IE 9]>
+  <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.6.1/html5shiv.js" type="text/javascript"></script>
+<![endif]-->
+
+<link rel="stylesheet" media="all" href="/assets/application-b744ed2a1fa23b7f05f44794ab08db7752f39faef8c6d344daaa4f4b48a6a8aa.css" />
+<link rel="shortcut icon" type="image/x-icon" href="/assets/favicon-6a68d85541341967120b740a5927c5843ea0848c88c392c58533098d02dea7e6.ico" />
+<script src="https://use.fontawesome.com/f04e65d045.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400italic,700italic,300,400,700">
+
+    <link rel="stylesheet" href="https://unpkg.com/vue-multiselect@2.1.0/dist/vue-multiselect.min.css">
+  </head>
+
+  <body class="smart-style-2 fixed-header daily_frequencies">
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id="
+height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+    <div id="page-loading" class="hidden">
+      <i class="fa fa-cog fa-spin"></i>
+      Carregando ...
+    </div>
+
+    <header id="header" style="height: 77px; background: #0A7307;">
+      <div id="logo-group" style="margin-top: 10px; margin-left: 10px;">
+        <a href="/"><img height="57px" alt="PREFEITURA MUNICIPAL DE BACABAL" style="background-color: transparent; border-radius: 3px;" src="https://i-diario-prod-app.s3.sa-east-1.amazonaws.com/uploads/entity_configuration/logo/1/IMG_0212.PNG?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIA6NQTYGSHOUV5R42Y%2F20261026%2Fsa-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261026T115935Z&amp;X-Amz-Expires=14400&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=7c1c985610748243e108dfc3697bcc598e03a588f6a3416120f93053cb13f934" /></a>
+      </div>
+
+        <div id="profile-selection">
+    <b-profile-changer></b-profile-changer>
+  </div>
+
+
+      <div class="pull-right" style="margin-top: 15px;">
+          <div id="hide-menu" class="btn-header pull-right">
+            <span>
+              <a href="javascript:void(0);" data-action="toggleMenu" title="Exibir/Esconder o Menu">
+                <i class="fa fa-reorder"></i>
+              </a>
+            </span>
+          </div>
+            <div id="logout" class="btn-header transparent pull-right">
+    <span>
+      <a id="sign_out" rel="nofollow" data-method="delete" href="/usuarios/sair"><i class="fa fa-sign-out"></i></a>
+    </span>
+  </div>
+
+<div class="btn-header transparent pull-right">
+  <a id="activity" class="activity-dropdown">
+    <i class="fa fa-bell"></i>
+    <b class="badge bounceIn animated">0</b>
+  </a>
+</div>
+
+<div class="ajax-dropdown notifications" style="display: none;">
+  <div class="ajax-notifications custom-scroll" style="opacity: 1;">
+    <ul class="notification-body">
+    </ul>
+  </div>
+</div>
+
+      </div>
+    </header>
+
+    
+<aside id="left-panel">
+  <nav>
+    <ul><li class=""><a href="/"><i class="fa fa-lg fa-fw fa-home"></i> <span class="menu-item-parent">Início</span></a></li> <li class=""><a href="/conta/editar"><i class="fa fa-lg fa-fw fa-user"></i> <span class="menu-item-parent">Meu perfil</span></a></li>   <li class=""><a href="/calendarios-letivo"><i class="fa fa-lg fa-fw fa-calendar"></i> <span class="menu-item-parent">Calendário letivo</span></a></li>    <li class="open"><a href="#"><i class="fa fa-lg fa-fw fa-check-square-o"></i> <span class="menu-item-parent">Frequência</span></a> <ul style="display: block;"><li class="current"><a href="/diario-de-frequencia/novo"><span class="menu-item-parent">Frequência: Educação Infantil, AEE, Educar e Sábado Letivo</span></a></li> <li class=""><a href="/frequencia-em-lote/novo"><span class="menu-item-parent">Frequência: Ensino Fundamental e EJA</span></a></li> <li class=""><a href="/justificativas-de-falta"><span class="menu-item-parent">Justificativas de falta</span></a></li> </ul></li> <li class=""><a href="#"><i class="fa fa-lg fa-fw fa-cubes"></i> <span class="menu-item-parent">BNCC</span></a> <ul><li class=""><a href="/objetivos-de-aprendizagem-e-habilidades"><span class="menu-item-parent">Objetivos de aprendizagem e habilidades</span></a></li> </ul></li> <li class=""><a href="#"><i class="fa fa-lg fa-fw fa-book"></i> <span class="menu-item-parent">Planos de ensino</span></a> <ul><li class=""><a href="/planos-de-ensino-por-disciplina"><span class="menu-item-parent">Planos de ensino por componente curricular</span></a></li> </ul></li> <li class=""><a href="#"><i class="fa fa-lg fa-fw fa-pencil"></i> <span class="menu-item-parent">Planos de aula</span></a> <ul><li class=""><a href="/planos-de-aulas-por-disciplina"><span class="menu-item-parent">Planos de aula por componente curricular/temática </span></a></li> </ul></li> <li class=""><a href="#"><i class="fa fa-lg fa-fw fa-pencil-square-o"></i> <span class="menu-item-parent">Registros de conteúdo</span></a> <ul><li class=""><a href="/registros-de-conteudos-por-disciplina"><span class="menu-item-parent">Registros de conteúdos por componente curricular</span></a></li> </ul></li> <li class=""><a href="#"><i class="fa fa-lg fa-fw fa-file-text-o"></i> <span class="menu-item-parent">Avaliações</span></a> <ul>   <li class=""><a href="/avaliacoes"><span class="menu-item-parent">Avaliações numéricas</span></a></li> <li class=""><a href="/diario-de-avaliacoes"><span class="menu-item-parent">Diário de avaliações</span></a></li> <li class=""><a href="/dispensa-de-avaliacoes"><span class="menu-item-parent">Dispensa de avaliações</span></a></li>   </ul></li> <li class=""><a href="#"><i class="fa fa-lg fa-fw fa-file-text"></i> <span class="menu-item-parent">Recuperações</span></a> <ul>   <li class=""><a href="/diario-de-recuperacoes-de-avaliacoes-da-menor-nota"><span class="menu-item-parent">Diário de recuperações de avaliações da menor nota</span></a></li></ul></li> <li class=""><a href="/diario-de-observacoes"><i class="fa fa-lg fa-fw fa-sticky-note-o"></i> <span class="menu-item-parent">Educação Especial</span></a></li> <li class=""><a href="#"><i class="fa fa-lg fa-fw fa-files-o"></i> <span class="menu-item-parent">Relatórios</span></a> <ul><li class=""><a href="/relatorios/registro-de-avaliacoes"><span class="menu-item-parent">Registro de avaliações numéricas</span></a></li> <li class=""><a href="/relatorios/registro-de-frequencia"><span class="menu-item-parent">Registro de frequência</span></a></li>  <li class=""><a href="/relatorios/registro-de-observacoes"><span class="menu-item-parent">Registro de PEI/PAEE/Relatórios do Mediador</span></a></li> <li class=""><a href="/relatorios/planos-de-aula-por-disciplina"><span class="menu-item-parent">Registro de conteúdos por componente curricular</span></a></li>  <li class=""><a href="/relatorios/registro-de-justificativa-de-faltas"><span class="menu-item-parent">Registro de justificativa de faltas</span></a></li> <li class=""><a href="/relatorios/boletim-do-professor"><span class="menu-item-parent">Boletim do professor</span></a></li> </ul></li> <li class=""><a href="/envio-de-avaliacoes"><i class="fa fa-lg fa-fw fa-arrow-circle-up"></i> <span class="menu-item-parent">Envio de avaliações</span></a></li></ul>
+  </nav>
+</aside>
+
+<input value="edit_multiple" type="hidden" name="current_action_[]" id="current_action_" />
+
+
+    <div id="main" role="main">
+      <div id="ribbon" style="padding-left: 15px; padding-top: 15px;">
+        <ol class="breadcrumb"><li><a href="/">Início</a></li> <li><a href="#"><i class="fa fa-check-square-o fa-fw"></i> Frequência</a></li> <li><a href="/diario-de-frequencia/novo">Frequência: Educação Infantil, AEE, Educar e Sábado Letivo</a></li></ol>
+      </div>
+
+      
+
+      <div id="content">
+        <div id="flash-messages">
+          
+        </div>
+
+        <section id="widget-grid" class="">
+          <div class="row">
+            <article class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+              <div class="jarviswidget">
+                <header>
+                  <h2><i class="fa fa-fw fa-check-square-o"></i> Frequência: Educação Infantil, AEE, Educar e Sábado Letivo</h2>
+                  
+                </header>
+
+                <div id="content-page">
+                  
+<div class="widget-body no-padding">
+  <table class="table table-bordered table-only-inner-bordered">
+    <thead>
+      <tr>
+        <th>Escola</th>
+        <th>Turma</th>
+        <th>Componente Curricular</th>
+        <th>Data</th>
+      </tr>
+    </thead>
+    <tbody style="border-bottom: 1px solid #ccc;">
+      <tr>
+        <td>UEF ALICE ARAUJO</td>
+        <td>2° ETAPA-NÍVEL I</td>
+        <td>Arte (EJAI)</td>
+        <td>21/08/2026</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <form class="simple_form smart-form daily_frequency" novalidate="novalidate" id="new_daily_frequency" action="/diario-de-frequencia/create_or_update_multiple" accept-charset="UTF-8" method="post"><input name="utf8" type="hidden" value="&#x2713;" /><input type="hidden" name="_method" value="put" /><input type="hidden" name="authenticity_token" value="BrrC4qRpA7/XXVR/nRBsYQVgkD74z3XV1NrVD8r05cMuoKpKTZJgbfacuI34bvwthjyXlqlNwvWTQlDKbEfUvg==" />
+
+
+    <div class="frequency-legend">
+      <strong>Legenda:</strong>
+
+      <div class="frequency-legend-item">
+        <label class="checkbox checkbox-frequency">
+          <input type="checkbox" checked disabled>
+          <i></i>
+          <span class="hide">Presente</span>
+        </label>
+        Presente
+      </div>
+
+      <div class="frequency-legend-item">
+        <label class="checkbox checkbox-frequency">
+          <input type="checkbox" disabled>
+          <i></i>
+          <span class="hide">Ausente</span>
+        </label>
+        Ausente
+      </div>
+
+      <div class="frequency-legend-item">
+        <label title="" class="checkbox checkbox-frequency justified">
+          <input type="checkbox" disabled>
+          <i></i>
+          <span class="hide">Falta justificada</span>
+        </label>
+        Falta justificada
+      </div>
+
+      <a href="#" class="btn btn-primary frequency-legend-button no-confirm" data-toggle="modal" data-target="#absence-justification-modal">
+        Inserir falta justificada por período
+      </a>
+
+    </div>
+
+    <table class="table table-bordered table-only-inner-bordered table-striped table-hover">
+      <thead>
+        <th style="width: 65px;">Sequencial</th>
+        <th style="min-width: 200px;">Aluno</th>
+            <th>
+                3ª Aula - 
+              Presença
+            </th>
+      </thead>
+      <tbody>
+        <input type="hidden" value="true" id="new_record">
+        <input type="hidden" value="51" name="daily_frequency[unity_id]" id="daily_frequency_unity_id" />
+        <input type="hidden" value="743" name="daily_frequency[classroom_id]" id="daily_frequency_classroom_id" />
+        <input type="hidden" value="21/08/2026" name="daily_frequency[frequency_date]" id="daily_frequency_frequency_date" />
+        <input type="hidden" value="18" name="daily_frequency[discipline_id]" id="daily_frequency_discipline_id" />
+        <input type="hidden" value="3" name="daily_frequency[period]" id="daily_frequency_period" />
+              <tr class="nested-fields">
+  <td>
+    1
+  </td>
+  <td>
+    <span class="multiline">Antonia Maria Souza Pereira</span>
+  </td>
+
+
+    <input type="hidden" name="daily_frequency[daily_frequencies][3][class_number]"
+      value="3">
+
+    
+
+      <td>
+        <div>
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014306][id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014306_id" />
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014306][daily_frequency_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014306_daily_frequency_id" />
+          <input value="14306" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014306][student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014306_student_id" />
+          <input value="false" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014306][dependence]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014306_dependence" />
+          <input value="true" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014306][active]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014306_active" />
+          <input class="hidden-justified" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014306][absence_justification_student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014306_absence_justification_student_id" />
+
+            <label class="checkbox checkbox-frequency ">
+              <input name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014306][present]" type="hidden" value="0" /><input data-id="checkbox-id" type="checkbox" value="1" checked="checked" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014306][present]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014306_present" />
+              <i></i>
+              <input type="checkbox" class="hide">
+              <span class="hide">Lançar frequência</span>
+            </label>
+
+        </div>
+      </td>
+
+</tr>
+
+              <tr class="nested-fields">
+  <td>
+    2
+  </td>
+  <td>
+    <span class="multiline">Flávio Correia Pinheiro</span>
+  </td>
+
+
+    <input type="hidden" name="daily_frequency[daily_frequencies][3][class_number]"
+      value="3">
+
+    
+
+      <td>
+        <div>
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008173][id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008173_id" />
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008173][daily_frequency_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008173_daily_frequency_id" />
+          <input value="8173" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008173][student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008173_student_id" />
+          <input value="false" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008173][dependence]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008173_dependence" />
+          <input value="true" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008173][active]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008173_active" />
+          <input class="hidden-justified" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008173][absence_justification_student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008173_absence_justification_student_id" />
+
+            <label class="checkbox checkbox-frequency ">
+              <input name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008173][present]" type="hidden" value="0" /><input data-id="checkbox-id" type="checkbox" value="1" checked="checked" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008173][present]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008173_present" />
+              <i></i>
+              <input type="checkbox" class="hide">
+              <span class="hide">Lançar frequência</span>
+            </label>
+
+        </div>
+      </td>
+
+</tr>
+
+              <tr class="nested-fields">
+  <td>
+    3
+  </td>
+  <td>
+    <span class="multiline">Francisca das Chagas Araújo</span>
+  </td>
+
+
+    <input type="hidden" name="daily_frequency[daily_frequencies][3][class_number]"
+      value="3">
+
+    
+
+      <td>
+        <div>
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014315][id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014315_id" />
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014315][daily_frequency_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014315_daily_frequency_id" />
+          <input value="14315" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014315][student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014315_student_id" />
+          <input value="false" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014315][dependence]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014315_dependence" />
+          <input value="true" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014315][active]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014315_active" />
+          <input class="hidden-justified" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014315][absence_justification_student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014315_absence_justification_student_id" />
+
+            <label class="checkbox checkbox-frequency ">
+              <input name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014315][present]" type="hidden" value="0" /><input data-id="checkbox-id" type="checkbox" value="1" checked="checked" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014315][present]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014315_present" />
+              <i></i>
+              <input type="checkbox" class="hide">
+              <span class="hide">Lançar frequência</span>
+            </label>
+
+        </div>
+      </td>
+
+</tr>
+
+              <tr class="nested-fields">
+  <td>
+    4
+  </td>
+  <td>
+    <span class="multiline">Francisco das Chagas Silva Oliveira</span>
+  </td>
+
+
+    <input type="hidden" name="daily_frequency[daily_frequencies][3][class_number]"
+      value="3">
+
+    
+
+      <td>
+        <div>
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014312][id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014312_id" />
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014312][daily_frequency_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014312_daily_frequency_id" />
+          <input value="14312" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014312][student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014312_student_id" />
+          <input value="false" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014312][dependence]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014312_dependence" />
+          <input value="true" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014312][active]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014312_active" />
+          <input class="hidden-justified" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014312][absence_justification_student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014312_absence_justification_student_id" />
+
+            <label class="checkbox checkbox-frequency ">
+              <input name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014312][present]" type="hidden" value="0" /><input data-id="checkbox-id" type="checkbox" value="1" checked="checked" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014312][present]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014312_present" />
+              <i></i>
+              <input type="checkbox" class="hide">
+              <span class="hide">Lançar frequência</span>
+            </label>
+
+        </div>
+      </td>
+
+</tr>
+
+              <tr class="nested-fields">
+  <td>
+    5
+  </td>
+  <td>
+    <span class="multiline">Irene Borba da Silva</span>
+  </td>
+
+
+    <input type="hidden" name="daily_frequency[daily_frequencies][3][class_number]"
+      value="3">
+
+    
+
+      <td>
+        <div>
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008180][id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008180_id" />
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008180][daily_frequency_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008180_daily_frequency_id" />
+          <input value="8180" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008180][student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008180_student_id" />
+          <input value="false" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008180][dependence]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008180_dependence" />
+          <input value="true" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008180][active]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008180_active" />
+          <input class="hidden-justified" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008180][absence_justification_student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008180_absence_justification_student_id" />
+
+            <label class="checkbox checkbox-frequency ">
+              <input name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008180][present]" type="hidden" value="0" /><input data-id="checkbox-id" type="checkbox" value="1" checked="checked" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008180][present]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008180_present" />
+              <i></i>
+              <input type="checkbox" class="hide">
+              <span class="hide">Lançar frequência</span>
+            </label>
+
+        </div>
+      </td>
+
+</tr>
+
+              <tr class="nested-fields">
+  <td>
+    6
+  </td>
+  <td>
+    <span class="multiline">Karliane de Paula Silva</span>
+  </td>
+
+
+    <input type="hidden" name="daily_frequency[daily_frequencies][3][class_number]"
+      value="3">
+
+    
+
+      <td>
+        <div>
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018001][id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000018001_id" />
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018001][daily_frequency_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000018001_daily_frequency_id" />
+          <input value="18001" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018001][student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000018001_student_id" />
+          <input value="false" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018001][dependence]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000018001_dependence" />
+          <input value="true" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018001][active]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000018001_active" />
+          <input class="hidden-justified" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018001][absence_justification_student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000018001_absence_justification_student_id" />
+
+            <label class="checkbox checkbox-frequency ">
+              <input name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018001][present]" type="hidden" value="0" /><input data-id="checkbox-id" type="checkbox" value="1" checked="checked" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018001][present]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000018001_present" />
+              <i></i>
+              <input type="checkbox" class="hide">
+              <span class="hide">Lançar frequência</span>
+            </label>
+
+        </div>
+      </td>
+
+</tr>
+
+              <tr class="nested-fields">
+  <td>
+    7
+  </td>
+  <td>
+    <span class="multiline">MARCELINA SANTOS SILVA</span>
+  </td>
+
+
+    <input type="hidden" name="daily_frequency[daily_frequencies][3][class_number]"
+      value="3">
+
+    
+
+      <td>
+        <div>
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018779][id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000018779_id" />
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018779][daily_frequency_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000018779_daily_frequency_id" />
+          <input value="18779" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018779][student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000018779_student_id" />
+          <input value="false" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018779][dependence]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000018779_dependence" />
+          <input value="true" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018779][active]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000018779_active" />
+          <input class="hidden-justified" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018779][absence_justification_student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000018779_absence_justification_student_id" />
+
+            <label class="checkbox checkbox-frequency ">
+              <input name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018779][present]" type="hidden" value="0" /><input data-id="checkbox-id" type="checkbox" value="1" checked="checked" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018779][present]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000018779_present" />
+              <i></i>
+              <input type="checkbox" class="hide">
+              <span class="hide">Lançar frequência</span>
+            </label>
+
+        </div>
+      </td>
+
+</tr>
+
+              <tr class="nested-fields">
+  <td>
+    8
+  </td>
+  <td>
+    <span class="multiline">Maria da Glória Silva de Sousa</span>
+  </td>
+
+
+    <input type="hidden" name="daily_frequency[daily_frequencies][3][class_number]"
+      value="3">
+
+    
+
+      <td>
+        <div>
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014330][id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014330_id" />
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014330][daily_frequency_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014330_daily_frequency_id" />
+          <input value="14330" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014330][student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014330_student_id" />
+          <input value="false" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014330][dependence]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014330_dependence" />
+          <input value="true" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014330][active]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014330_active" />
+          <input class="hidden-justified" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014330][absence_justification_student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014330_absence_justification_student_id" />
+
+            <label class="checkbox checkbox-frequency ">
+              <input name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014330][present]" type="hidden" value="0" /><input data-id="checkbox-id" type="checkbox" value="1" checked="checked" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014330][present]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014330_present" />
+              <i></i>
+              <input type="checkbox" class="hide">
+              <span class="hide">Lançar frequência</span>
+            </label>
+
+        </div>
+      </td>
+
+</tr>
+
+              <tr class="nested-fields">
+  <td>
+    9
+  </td>
+  <td>
+    <span class="multiline">Maria das Dores Cardoso Silva</span>
+  </td>
+
+
+    <input type="hidden" name="daily_frequency[daily_frequencies][3][class_number]"
+      value="3">
+
+    
+
+      <td>
+        <div>
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014331][id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014331_id" />
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014331][daily_frequency_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014331_daily_frequency_id" />
+          <input value="14331" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014331][student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014331_student_id" />
+          <input value="false" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014331][dependence]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014331_dependence" />
+          <input value="true" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014331][active]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014331_active" />
+          <input class="hidden-justified" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014331][absence_justification_student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014331_absence_justification_student_id" />
+
+            <label class="checkbox checkbox-frequency ">
+              <input name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014331][present]" type="hidden" value="0" /><input data-id="checkbox-id" type="checkbox" value="1" checked="checked" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014331][present]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014331_present" />
+              <i></i>
+              <input type="checkbox" class="hide">
+              <span class="hide">Lançar frequência</span>
+            </label>
+
+        </div>
+      </td>
+
+</tr>
+
+              <tr class="nested-fields">
+  <td>
+    10
+  </td>
+  <td>
+    <span class="multiline">Maria das Graças Gomes</span>
+  </td>
+
+
+    <input type="hidden" name="daily_frequency[daily_frequencies][3][class_number]"
+      value="3">
+
+    
+
+      <td>
+        <div>
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014308][id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014308_id" />
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014308][daily_frequency_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014308_daily_frequency_id" />
+          <input value="14308" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014308][student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014308_student_id" />
+          <input value="false" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014308][dependence]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014308_dependence" />
+          <input value="true" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014308][active]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014308_active" />
+          <input class="hidden-justified" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014308][absence_justification_student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014308_absence_justification_student_id" />
+
+            <label class="checkbox checkbox-frequency ">
+              <input name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014308][present]" type="hidden" value="0" /><input data-id="checkbox-id" type="checkbox" value="1" checked="checked" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014308][present]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014308_present" />
+              <i></i>
+              <input type="checkbox" class="hide">
+              <span class="hide">Lançar frequência</span>
+            </label>
+
+        </div>
+      </td>
+
+</tr>
+
+              <tr class="nested-fields">
+  <td>
+    11
+  </td>
+  <td>
+    <span class="multiline">Maria das Graças da Silva</span>
+  </td>
+
+
+    <input type="hidden" name="daily_frequency[daily_frequencies][3][class_number]"
+      value="3">
+
+    
+
+      <td>
+        <div>
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008189][id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008189_id" />
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008189][daily_frequency_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008189_daily_frequency_id" />
+          <input value="8189" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008189][student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008189_student_id" />
+          <input value="false" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008189][dependence]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008189_dependence" />
+          <input value="true" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008189][active]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008189_active" />
+          <input class="hidden-justified" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008189][absence_justification_student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008189_absence_justification_student_id" />
+
+            <label class="checkbox checkbox-frequency ">
+              <input name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008189][present]" type="hidden" value="0" /><input data-id="checkbox-id" type="checkbox" value="1" checked="checked" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008189][present]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008189_present" />
+              <i></i>
+              <input type="checkbox" class="hide">
+              <span class="hide">Lançar frequência</span>
+            </label>
+
+        </div>
+      </td>
+
+</tr>
+
+              <tr class="nested-fields">
+  <td>
+    12
+  </td>
+  <td>
+    <span class="multiline">Maria das Neves Silva de Sousa</span>
+  </td>
+
+
+    <input type="hidden" name="daily_frequency[daily_frequencies][3][class_number]"
+      value="3">
+
+    
+
+      <td>
+        <div>
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008193][id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008193_id" />
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008193][daily_frequency_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008193_daily_frequency_id" />
+          <input value="8193" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008193][student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008193_student_id" />
+          <input value="false" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008193][dependence]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008193_dependence" />
+          <input value="true" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008193][active]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008193_active" />
+          <input class="hidden-justified" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008193][absence_justification_student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008193_absence_justification_student_id" />
+
+            <label class="checkbox checkbox-frequency ">
+              <input name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008193][present]" type="hidden" value="0" /><input data-id="checkbox-id" type="checkbox" value="1" checked="checked" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008193][present]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008193_present" />
+              <i></i>
+              <input type="checkbox" class="hide">
+              <span class="hide">Lançar frequência</span>
+            </label>
+
+        </div>
+      </td>
+
+</tr>
+
+              <tr class="nested-fields">
+  <td>
+    13
+  </td>
+  <td>
+    <span class="multiline">Maria de Jesus Souza Maurício</span>
+  </td>
+
+
+    <input type="hidden" name="daily_frequency[daily_frequencies][3][class_number]"
+      value="3">
+
+    
+
+      <td>
+        <div>
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014309][id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014309_id" />
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014309][daily_frequency_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014309_daily_frequency_id" />
+          <input value="14309" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014309][student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014309_student_id" />
+          <input value="false" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014309][dependence]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014309_dependence" />
+          <input value="true" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014309][active]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014309_active" />
+          <input class="hidden-justified" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014309][absence_justification_student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014309_absence_justification_student_id" />
+
+            <label class="checkbox checkbox-frequency ">
+              <input name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014309][present]" type="hidden" value="0" /><input data-id="checkbox-id" type="checkbox" value="1" checked="checked" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014309][present]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014309_present" />
+              <i></i>
+              <input type="checkbox" class="hide">
+              <span class="hide">Lançar frequência</span>
+            </label>
+
+        </div>
+      </td>
+
+</tr>
+
+              <tr class="nested-fields">
+  <td>
+    14
+  </td>
+  <td>
+    <span class="multiline">Maria do Socorro Silva</span>
+  </td>
+
+
+    <input type="hidden" name="daily_frequency[daily_frequencies][3][class_number]"
+      value="3">
+
+    
+
+      <td>
+        <div>
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008199][id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008199_id" />
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008199][daily_frequency_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008199_daily_frequency_id" />
+          <input value="8199" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008199][student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008199_student_id" />
+          <input value="false" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008199][dependence]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008199_dependence" />
+          <input value="true" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008199][active]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008199_active" />
+          <input class="hidden-justified" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008199][absence_justification_student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008199_absence_justification_student_id" />
+
+            <label class="checkbox checkbox-frequency ">
+              <input name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008199][present]" type="hidden" value="0" /><input data-id="checkbox-id" type="checkbox" value="1" checked="checked" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008199][present]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008199_present" />
+              <i></i>
+              <input type="checkbox" class="hide">
+              <span class="hide">Lançar frequência</span>
+            </label>
+
+        </div>
+      </td>
+
+</tr>
+
+              <tr class="nested-fields">
+  <td>
+    15
+  </td>
+  <td>
+    <span class="multiline">Raimunda Barbosa da SIlva</span>
+  </td>
+
+
+    <input type="hidden" name="daily_frequency[daily_frequencies][3][class_number]"
+      value="3">
+
+    
+
+      <td>
+        <div>
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014332][id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014332_id" />
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014332][daily_frequency_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014332_daily_frequency_id" />
+          <input value="14332" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014332][student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014332_student_id" />
+          <input value="false" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014332][dependence]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014332_dependence" />
+          <input value="true" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014332][active]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014332_active" />
+          <input class="hidden-justified" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014332][absence_justification_student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014332_absence_justification_student_id" />
+
+            <label class="checkbox checkbox-frequency ">
+              <input name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014332][present]" type="hidden" value="0" /><input data-id="checkbox-id" type="checkbox" value="1" checked="checked" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014332][present]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014332_present" />
+              <i></i>
+              <input type="checkbox" class="hide">
+              <span class="hide">Lançar frequência</span>
+            </label>
+
+        </div>
+      </td>
+
+</tr>
+
+              <tr class="nested-fields">
+  <td>
+    16
+  </td>
+  <td>
+    <span class="multiline">Raimunda Gonçalves Nunes</span>
+  </td>
+
+
+    <input type="hidden" name="daily_frequency[daily_frequencies][3][class_number]"
+      value="3">
+
+    
+
+      <td>
+        <div>
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008210][id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008210_id" />
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008210][daily_frequency_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008210_daily_frequency_id" />
+          <input value="8210" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008210][student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008210_student_id" />
+          <input value="false" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008210][dependence]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008210_dependence" />
+          <input value="true" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008210][active]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008210_active" />
+          <input class="hidden-justified" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008210][absence_justification_student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008210_absence_justification_student_id" />
+
+            <label class="checkbox checkbox-frequency ">
+              <input name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008210][present]" type="hidden" value="0" /><input data-id="checkbox-id" type="checkbox" value="1" checked="checked" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008210][present]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008210_present" />
+              <i></i>
+              <input type="checkbox" class="hide">
+              <span class="hide">Lançar frequência</span>
+            </label>
+
+        </div>
+      </td>
+
+</tr>
+
+              <tr class="nested-fields">
+  <td>
+    17
+  </td>
+  <td>
+    <span class="multiline">Raimundo Nonato Monteiro</span>
+  </td>
+
+
+    <input type="hidden" name="daily_frequency[daily_frequencies][3][class_number]"
+      value="3">
+
+    
+
+      <td>
+        <div>
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014299][id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014299_id" />
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014299][daily_frequency_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014299_daily_frequency_id" />
+          <input value="14299" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014299][student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014299_student_id" />
+          <input value="false" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014299][dependence]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014299_dependence" />
+          <input value="true" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014299][active]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014299_active" />
+          <input class="hidden-justified" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014299][absence_justification_student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014299_absence_justification_student_id" />
+
+            <label class="checkbox checkbox-frequency ">
+              <input name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014299][present]" type="hidden" value="0" /><input data-id="checkbox-id" type="checkbox" value="1" checked="checked" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000014299][present]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000014299_present" />
+              <i></i>
+              <input type="checkbox" class="hide">
+              <span class="hide">Lançar frequência</span>
+            </label>
+
+        </div>
+      </td>
+
+</tr>
+
+              <tr class="nested-fields">
+  <td>
+    18
+  </td>
+  <td>
+    <span class="multiline">Rosa Maria da Conceição</span>
+  </td>
+
+
+    <input type="hidden" name="daily_frequency[daily_frequencies][3][class_number]"
+      value="3">
+
+    
+
+      <td>
+        <div>
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008216][id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008216_id" />
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008216][daily_frequency_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008216_daily_frequency_id" />
+          <input value="8216" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008216][student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008216_student_id" />
+          <input value="false" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008216][dependence]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008216_dependence" />
+          <input value="true" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008216][active]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008216_active" />
+          <input class="hidden-justified" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008216][absence_justification_student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008216_absence_justification_student_id" />
+
+            <label class="checkbox checkbox-frequency ">
+              <input name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008216][present]" type="hidden" value="0" /><input data-id="checkbox-id" type="checkbox" value="1" checked="checked" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008216][present]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008216_present" />
+              <i></i>
+              <input type="checkbox" class="hide">
+              <span class="hide">Lançar frequência</span>
+            </label>
+
+        </div>
+      </td>
+
+</tr>
+
+              <tr class="nested-fields">
+  <td>
+    19
+  </td>
+  <td>
+    <span class="multiline">ROSIMARY LIMA SOUSA</span>
+  </td>
+
+
+    <input type="hidden" name="daily_frequency[daily_frequencies][3][class_number]"
+      value="3">
+
+    
+
+      <td>
+        <div>
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018983][id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000018983_id" />
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018983][daily_frequency_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000018983_daily_frequency_id" />
+          <input value="18983" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018983][student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000018983_student_id" />
+          <input value="false" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018983][dependence]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000018983_dependence" />
+          <input value="true" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018983][active]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000018983_active" />
+          <input class="hidden-justified" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018983][absence_justification_student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000018983_absence_justification_student_id" />
+
+            <label class="checkbox checkbox-frequency ">
+              <input name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018983][present]" type="hidden" value="0" /><input data-id="checkbox-id" type="checkbox" value="1" checked="checked" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000018983][present]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000018983_present" />
+              <i></i>
+              <input type="checkbox" class="hide">
+              <span class="hide">Lançar frequência</span>
+            </label>
+
+        </div>
+      </td>
+
+</tr>
+
+              <tr class="nested-fields">
+  <td>
+    20
+  </td>
+  <td>
+    <span class="multiline">Welida Amancio da Silva</span>
+  </td>
+
+
+    <input type="hidden" name="daily_frequency[daily_frequencies][3][class_number]"
+      value="3">
+
+    
+
+      <td>
+        <div>
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008218][id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008218_id" />
+          <input type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008218][daily_frequency_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008218_daily_frequency_id" />
+          <input value="8218" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008218][student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008218_student_id" />
+          <input value="false" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008218][dependence]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008218_dependence" />
+          <input value="true" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008218][active]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008218_active" />
+          <input class="hidden-justified" type="hidden" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008218][absence_justification_student_id]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008218_absence_justification_student_id" />
+
+            <label class="checkbox checkbox-frequency ">
+              <input name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008218][present]" type="hidden" value="0" /><input data-id="checkbox-id" type="checkbox" value="1" checked="checked" name="daily_frequency[daily_frequencies][3][students_attributes][00000000030000008218][present]" id="daily_frequency_daily_frequencies_3_students_attributes_00000000030000008218_present" />
+              <i></i>
+              <input type="checkbox" class="hide">
+              <span class="hide">Lançar frequência</span>
+            </label>
+
+        </div>
+      </td>
+
+</tr>
+
+
+
+      </tbody>
+    </table>
+
+    <footer>
+      <div id="flash-messages-bottom">
+        
+      </div>
+
+      <div class="pull-left">
+        <a class="btn btn-default pull-left" href="/diario-de-frequencia/novo">Voltar</a>
+      </div>
+      <div class="pull-right">
+        <input type="submit" name="commit" value="Salvar" class="btn new-save-style" data-disable-with="Salvando..." />
+      </div>
+      <div class="pull-right" style="margin-right: 10px;">
+        <div class="control-group boolean optional daily_frequency_receive_email_confirmation"><div class="controls input"><input value="0" type="hidden" name="daily_frequency[receive_email_confirmation]" /><label class="checkbox"><input class="boolean optional" type="checkbox" value="1" name="daily_frequency[receive_email_confirmation]" id="daily_frequency_receive_email_confirmation" /> Desejo receber confirmação dos lançamentos por e-mail.<i></i></label></div></div>
+      </div>
+    </footer>
+</form>
+  <form class="simple_form smart-form" id="absence_justification" novalidate="novalidate" action="/justificativas-de-falta" accept-charset="UTF-8" method="post"><input name="utf8" type="hidden" value="&#x2713;" /><input type="hidden" name="authenticity_token" value="vU9f9WLKadUF44B3gg9qpXWZmTtGesAwwULuA+pWikGVVTddizEKByQibIXncfrp9sWekxf4dxCG2mvGTOW7PA==" />
+  <input value="51" type="hidden" name="absence_justification[unity_id]" id="absence_justification_unity_id" />
+  <input value="743" type="hidden" name="absence_justification[classroom_id]" id="absence_justification_classroom_id" />
+  <input value="2026-08-21" type="hidden" name="absence_justification[frequency_date]" id="absence_justification_frequency_date" />
+  <input value="18" type="hidden" name="absence_justification[discipline_id]" id="absence_justification_discipline_id" />
+  <input value="3" type="hidden" name="absence_justification[period]" id="absence_justification_period" />
+  <input value="3" type="hidden" name="absence_justification[class_numbers_original]" id="absence_justification_class_numbers_original" />
+  <div class="modal fade" tabindex="-1" role="dialog" id="absence-justification-modal" aria-hidden="true">
+    <div class="modal-dialog" style="width: 480px;">
+      <div class="modal-content" style="background-color: #F8F8F8">
+        <div class="modal-header">
+          <button type="button" class="close no-confirm" data-dismiss="modal">
+            <span aria-hidden="true">&times;</span>
+            <span class="sr-only">Fechar</span>
+          </button>
+          <h4 class="modal-title">
+            Adicionar justificativa
+          </h4>
+        </div>
+        <div class="modal-body smart-form">
+          <fieldset style="background-color: #F8F8F8">
+            <div class="row">
+              <div class="col col-sm-12">
+                <div class="control-group select2 required absence_justification_students"><label class="select2 required control-label" for="absence_justification_student_ids">Alunos <abbr title="obrigatório">*</abbr></label><div class="controls input"><input data-without-json-parser="true" data-elements="[{&quot;id&quot;:&quot;empty&quot;,&quot;name&quot;:&quot;\u003coption\u003e\u003c/option\u003e&quot;,&quot;text&quot;:&quot;&quot;},{&quot;id&quot;:14306,&quot;name&quot;:&quot;Antonia Maria Souza Pereira&quot;,&quot;text&quot;:&quot;Antonia Maria Souza Pereira&quot;},{&quot;id&quot;:8173,&quot;name&quot;:&quot;Flávio Correia Pinheiro&quot;,&quot;text&quot;:&quot;Flávio Correia Pinheiro&quot;},{&quot;id&quot;:14315,&quot;name&quot;:&quot;Francisca das Chagas Araújo&quot;,&quot;text&quot;:&quot;Francisca das Chagas Araújo&quot;},{&quot;id&quot;:14312,&quot;name&quot;:&quot;Francisco das Chagas Silva Oliveira&quot;,&quot;text&quot;:&quot;Francisco das Chagas Silva Oliveira&quot;},{&quot;id&quot;:8180,&quot;name&quot;:&quot;Irene Borba da Silva&quot;,&quot;text&quot;:&quot;Irene Borba da Silva&quot;},{&quot;id&quot;:18001,&quot;name&quot;:&quot;Karliane de Paula Silva&quot;,&quot;text&quot;:&quot;Karliane de Paula Silva&quot;},{&quot;id&quot;:18779,&quot;name&quot;:&quot;MARCELINA SANTOS SILVA&quot;,&quot;text&quot;:&quot;MARCELINA SANTOS SILVA&quot;},{&quot;id&quot;:14330,&quot;name&quot;:&quot;Maria da Glória Silva de Sousa&quot;,&quot;text&quot;:&quot;Maria da Glória Silva de Sousa&quot;},{&quot;id&quot;:14331,&quot;name&quot;:&quot;Maria das Dores Cardoso Silva&quot;,&quot;text&quot;:&quot;Maria das Dores Cardoso Silva&quot;},{&quot;id&quot;:14308,&quot;name&quot;:&quot;Maria das Graças Gomes&quot;,&quot;text&quot;:&quot;Maria das Graças Gomes&quot;},{&quot;id&quot;:8189,&quot;name&quot;:&quot;Maria das Graças da Silva&quot;,&quot;text&quot;:&quot;Maria das Graças da Silva&quot;},{&quot;id&quot;:8193,&quot;name&quot;:&quot;Maria das Neves Silva de Sousa&quot;,&quot;text&quot;:&quot;Maria das Neves Silva de Sousa&quot;},{&quot;id&quot;:14309,&quot;name&quot;:&quot;Maria de Jesus Souza Maurício&quot;,&quot;text&quot;:&quot;Maria de Jesus Souza Maurício&quot;},{&quot;id&quot;:8199,&quot;name&quot;:&quot;Maria do Socorro Silva&quot;,&quot;text&quot;:&quot;Maria do Socorro Silva&quot;},{&quot;id&quot;:14332,&quot;name&quot;:&quot;Raimunda Barbosa da SIlva&quot;,&quot;text&quot;:&quot;Raimunda Barbosa da SIlva&quot;},{&quot;id&quot;:8210,&quot;name&quot;:&quot;Raimunda Gonçalves Nunes&quot;,&quot;text&quot;:&quot;Raimunda Gonçalves Nunes&quot;},{&quot;id&quot;:14299,&quot;name&quot;:&quot;Raimundo Nonato Monteiro&quot;,&quot;text&quot;:&quot;Raimundo Nonato Monteiro&quot;},{&quot;id&quot;:8216,&quot;name&quot;:&quot;Rosa Maria da Conceição&quot;,&quot;text&quot;:&quot;Rosa Maria da Conceição&quot;},{&quot;id&quot;:18983,&quot;name&quot;:&quot;ROSIMARY LIMA SOUSA&quot;,&quot;text&quot;:&quot;ROSIMARY LIMA SOUSA&quot;},{&quot;id&quot;:8218,&quot;name&quot;:&quot;Welida Amancio da Silva&quot;,&quot;text&quot;:&quot;Welida Amancio da Silva&quot;}]" data-multiple="true" class="select2 required" required="required" aria-required="true" type="hidden" style="width: 100%;" value="" name="absence_justification[student_ids]" id="absence_justification_student_ids" /></div></div>
+              </div>
+            </div>
+
+            <div class="row padding-bottom-16">
+              <div class="col col-sm-12">
+                <div class="control-group text optional absence_justification_justification"><label class="text optional control-label" for="absence_justification_justification">Justificativa</label><div class="controls input"><textarea class="form-control col col-sm-12 text optional" rows="5" name="absence_justification[justification]" id="absence_justification_justification">
+</textarea></div></div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col col-sm-6">
+                <div class="control-group date required absence_justification_absence_date"><label class="date required control-label" for="absence_justification_absence_date">Data inicial <abbr title="obrigatório">*</abbr></label><div class="controls input"><div class="icon-addon"><label for="absence_date" class="fa fa-calendar"></label><input class="string input-small form-control datepicker date required" size="10" type="text" data-mask="99/99/9999" name="absence_justification[absence_date]" id="absence_justification_absence_date" /></div></div></div>
+              </div>
+              <div class="col col-sm-6">
+                <div class="control-group date required absence_justification_absence_date_end"><label class="date required control-label" for="absence_justification_absence_date_end">Data final <abbr title="obrigatório">*</abbr></label><div class="controls input"><div class="icon-addon"><label for="absence_date_end" class="fa fa-calendar"></label><input class="string input-small form-control datepicker date required" size="10" type="text" data-mask="99/99/9999" name="absence_justification[absence_date_end]" id="absence_justification_absence_date_end" /></div></div></div>
+              </div>
+            </div>
+
+            <div class="row">
+                <div class="col col-sm-12">
+                  <div class="control-group select2 optional absence_justification_class_number"><label class="select2 optional control-label required" for="absence_justification_class_number">Aula</label><div class="controls input"><input data-without-json-parser="true" data-elements="[{&quot;id&quot;:1,&quot;name&quot;:1,&quot;text&quot;:1},{&quot;id&quot;:2,&quot;name&quot;:2,&quot;text&quot;:2},{&quot;id&quot;:3,&quot;name&quot;:3,&quot;text&quot;:3},{&quot;id&quot;:4,&quot;name&quot;:4,&quot;text&quot;:4},{&quot;id&quot;:5,&quot;name&quot;:5,&quot;text&quot;:5}]" data-multiple="true" class="select2 optional" type="hidden" style="width: 100%;" name="absence_justification[class_number]" id="absence_justification_class_number" /><p class="help-block">O não preenchimento do campo &#39;Aula&#39; vincula a justificativa de falta com todas as aulas do período selecionado.</p></div></div>
+                </div>
+            </div>
+          </fieldset>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default no-confirm" data-dismiss="modal">
+            Cancelar
+          </button>
+          <input type="submit" name="commit" value="Salvar" class="btn btn-primary" data-disable-with="Salvar" />
+        </div>
+      </div>
+    </div>
+  </div>
+</form>
+
+</div>
+
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <div class="page-footer">
+      <div class="row">
+        <div class="col-xs-12 col-sm-6">
+          <span class="txt-color-white">© Portabilis 2026</span>
+        </div>
+      </div>
+    </div>
+
+    <script type="text/javascript">
+         window.state = {"current_role":{"id":1651,"name":"Professor - E.F/EJAI (Nível: Professor) - UEF ALICE ARAUJO","can_change_school_year":true,"role_access_level":"teacher","unity_id":51},"available_roles":[{"id":1651,"name":"Professor - E.F/EJAI (Nível: Professor) - UEF ALICE ARAUJO","can_change_school_year":true,"role_access_level":"teacher","unity_id":51}],"current_unity":{"id":51,"name":"UEF ALICE ARAUJO"},"available_unities":[{"id":51,"name":"UEF ALICE ARAUJO"}],"current_school_year":{"id":2026,"name":2026},"available_school_years":[{"id":2026,"name":2026}],"current_classroom":{"id":743,"description":"2° ETAPA-NÍVEL I"},"available_classrooms":[{"id":743,"description":"2° ETAPA-NÍVEL I"}],"current_teacher":{"id":1646,"name":"ITACIANE ROCHA DA COSTA"},"available_teachers":[{"id":1646,"name":"ITACIANE ROCHA DA COSTA"}],"current_discipline":{"id":18,"discipline_id":18,"description":"Arte (EJAI)"},"available_disciplines":[{"id":18,"description":"Arte (EJAI)","knowledge_area_id":18,"discipline_id":18,"group_descriptors":false},{"id":15,"description":"Ciências (EJAI)","knowledge_area_id":15,"discipline_id":15,"group_descriptors":false},{"id":19,"description":"Ensino Religioso (EJAI)","knowledge_area_id":19,"discipline_id":19,"group_descriptors":false},{"id":21,"description":"Filosofia (EJAI)","knowledge_area_id":21,"discipline_id":21,"group_descriptors":false},{"id":17,"description":"Geografia (EJAI)","knowledge_area_id":17,"discipline_id":17,"group_descriptors":false},{"id":16,"description":"História (EJAI)","knowledge_area_id":16,"discipline_id":16,"group_descriptors":false},{"id":13,"description":"Língua Portuguesa (EJAI)","knowledge_area_id":13,"discipline_id":13,"group_descriptors":false},{"id":14,"description":"Matemática (EJAI)","knowledge_area_id":14,"discipline_id":14,"group_descriptors":false}],"teacher_id":1646,"current_profile":{"uuid":"743-18","classroom_description":"2° ETAPA-NÍVEL I","classroom_id":743,"description":"Arte (EJAI)","discipline_id":18,"group_descriptors":false,"knowledge_area_id":18},"profiles":[{"uuid":"743-18","group_descriptors":false,"knowledge_area_id":18,"classroom_id":743,"classroom_description":"2° ETAPA-NÍVEL I","description":"Arte (EJAI)","discipline_id":18,"label_color":"#DA70D6","year":2026,"unity_id":51,"teacher_id":1646},{"uuid":"743-15","group_descriptors":false,"knowledge_area_id":15,"classroom_id":743,"classroom_description":"2° ETAPA-NÍVEL I","description":"Ciências (EJAI)","discipline_id":15,"label_color":"#DA70D6","year":2026,"unity_id":51,"teacher_id":1646},{"uuid":"743-19","group_descriptors":false,"knowledge_area_id":19,"classroom_id":743,"classroom_description":"2° ETAPA-NÍVEL I","description":"Ensino Religioso (EJAI)","discipline_id":19,"label_color":"#DA70D6","year":2026,"unity_id":51,"teacher_id":1646},{"uuid":"743-21","group_descriptors":false,"knowledge_area_id":21,"classroom_id":743,"classroom_description":"2° ETAPA-NÍVEL I","description":"Filosofia (EJAI)","discipline_id":21,"label_color":"#DA70D6","year":2026,"unity_id":51,"teacher_id":1646},{"uuid":"743-17","group_descriptors":false,"knowledge_area_id":17,"classroom_id":743,"classroom_description":"2° ETAPA-NÍVEL I","description":"Geografia (EJAI)","discipline_id":17,"label_color":"#DA70D6","year":2026,"unity_id":51,"teacher_id":1646},{"uuid":"743-16","group_descriptors":false,"knowledge_area_id":16,"classroom_id":743,"classroom_description":"2° ETAPA-NÍVEL I","description":"História (EJAI)","discipline_id":16,"label_color":"#DA70D6","year":2026,"unity_id":51,"teacher_id":1646},{"uuid":"743-13","group_descriptors":false,"knowledge_area_id":13,"classroom_id":743,"classroom_description":"2° ETAPA-NÍVEL I","description":"Língua Portuguesa (EJAI)","discipline_id":13,"label_color":"#DA70D6","year":2026,"unity_id":51,"teacher_id":1646},{"uuid":"743-14","group_descriptors":false,"knowledge_area_id":14,"classroom_id":743,"classroom_description":"2° ETAPA-NÍVEL I","description":"Matemática (EJAI)","discipline_id":14,"label_color":"#DA70D6","year":2026,"unity_id":51,"teacher_id":1646}]};
+    </script>
+
+    <script src="/assets/application-cd0f6fa345b939e4dbc9ccfa08862c80cb96192d0e6c94f94a2fa54f7448d39a.js"></script>
+    <script src="/packs/js/app-9c99dc082f7b7d20a258.js"></script>
+    <link rel="stylesheet" media="screen" href="/packs/css/app-d3b66cd6.css" />
+
+      <script src="/assets/views/daily_frequencies/edit_multiple-af29b15bae0caf0e7751ba1048120ac1ad25520f386780657d1c3911355966cb.js"></script>
+  <script src="/assets/views/layouts/role_bar-b936f1515aa7b70588e8b1f33ec23b3d187e1e93c8f54c61b2097e4b8d843c8a.js"></script>
+
+  </body>
+</html>

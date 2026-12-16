@@ -1,0 +1,116 @@
+data;disciplina;status;detalhe
+29/10/2026;Filosofia;OK;
+29/10/2026;Filosofia;PULADO;já existe
+29/10/2026;História;OK;
+29/10/2026;Filosofia;PULADO;já existe
+29/10/2026;História;PULADO;já existe
+29/10/2026;Matemática;OK;
+30/10/2026;Arte;ERRO;"falha ao salvar: Data *
+deve ser um dia letivo | deve ser um dia letivo"
+30/10/2026;Ciências;ERRO;"falha ao salvar: Data *
+deve ser um dia letivo | deve ser um dia letivo"
+30/10/2026;Ensino Religioso;ERRO;"falha ao salvar: Data *
+deve ser um dia letivo | deve ser um dia letivo"
+29/10/2026;Filosofia;PULADO;já existe
+29/10/2026;História;PULADO;já existe
+29/10/2026;Matemática;PULADO;já existe
+30/10/2026;Arte;ERRO;"falha ao salvar: Data *
+deve ser um dia letivo | deve ser um dia letivo"
+30/10/2026;Ciências;ERRO;"falha ao salvar: Data *
+deve ser um dia letivo | deve ser um dia letivo"
+30/10/2026;Ensino Religioso;ERRO;"falha ao salvar: Data *
+deve ser um dia letivo | deve ser um dia letivo"
+29/10/2026;Filosofia;PULADO;já existe
+29/10/2026;História;PULADO;já existe
+29/10/2026;Matemática;PULADO;já existe
+03/11/2026;Ensino Religioso;OK;
+03/11/2026;Geografia;OK;
+03/11/2026;Língua Portuguesa;OK;
+04/11/2026;Ciências;OK;
+04/11/2026;História;OK;
+05/11/2026;Filosofia;OK;
+05/11/2026;História;OK;
+05/11/2026;Matemática;OK;
+06/11/2026;Arte;OK;
+06/11/2026;Ciências;OK;
+06/11/2026;Ensino Religioso;OK;
+06/11/2026;Geografia;OK;
+09/11/2026;Língua Portuguesa;OK;
+09/11/2026;Matemática;OK;
+10/11/2026;Ensino Religioso;OK;
+10/11/2026;Geografia;OK;
+10/11/2026;Língua Portuguesa;OK;
+11/11/2026;Ciências;OK;
+11/11/2026;História;OK;
+12/11/2026;Filosofia;OK;
+12/11/2026;História;OK;
+12/11/2026;Matemática;OK;
+13/11/2026;Arte;OK;
+13/11/2026;Ciências;OK;
+13/11/2026;Ensino Religioso;OK;
+13/11/2026;Geografia;OK;
+16/11/2026;Língua Portuguesa;OK;
+16/11/2026;Matemática;OK;
+17/11/2026;Ensino Religioso;OK;
+17/11/2026;Geografia;OK;
+17/11/2026;Língua Portuguesa;OK;
+18/11/2026;Ciências;OK;
+18/11/2026;História;OK;
+19/11/2026;Filosofia;OK;
+19/11/2026;História;OK;
+19/11/2026;Matemática;OK;
+23/11/2026;Língua Portuguesa;OK;
+23/11/2026;Matemática;OK;
+24/11/2026;Ensino Religioso;OK;
+24/11/2026;Geografia;OK;
+24/11/2026;Língua Portuguesa;OK;
+25/11/2026;Ciências;OK;
+25/11/2026;História;OK;
+26/11/2026;Filosofia;OK;
+26/11/2026;História;OK;
+26/11/2026;Matemática;OK;
+27/11/2026;Arte;OK;
+27/11/2026;Ciências;OK;
+27/11/2026;Ensino Religioso;OK;
+27/11/2026;Geografia;OK;
+30/11/2026;Língua Portuguesa;OK;
+30/11/2026;Matemática;OK;
+01/12/2026;Ensino Religioso;OK;
+01/12/2026;Geografia;OK;
+01/12/2026;Língua Portuguesa;OK;
+02/12/2026;Ciências;OK;
+02/12/2026;História;OK;
+03/12/2026;Filosofia;OK;
+03/12/2026;História;OK;
+03/12/2026;Matemática;OK;
+04/12/2026;Arte;OK;
+04/12/2026;Ciências;OK;
+04/12/2026;Ensino Religioso;OK;
+04/12/2026;Geografia;OK;
+07/12/2026;Língua Portuguesa;OK;
+07/12/2026;Matemática;OK;
+08/12/2026;Ensino Religioso;OK;
+08/12/2026;Geografia;OK;
+08/12/2026;Língua Portuguesa;OK;
+09/12/2026;Ciências;OK;
+09/12/2026;História;OK;
+10/12/2026;Filosofia;OK;
+10/12/2026;História;OK;
+10/12/2026;Matemática;OK;
+11/12/2026;Arte;OK;
+11/12/2026;Ciências;OK;
+11/12/2026;Ensino Religioso;OK;
+11/12/2026;Geografia;OK;
+14/12/2026;Língua Portuguesa;OK;
+14/12/2026;Matemática;OK;
+15/12/2026;Ensino Religioso;OK;
+15/12/2026;Geografia;OK;
+15/12/2026;Língua Portuguesa;OK;
+16/12/2026;Ciências;OK;
+16/12/2026;História;OK;
+17/12/2026;Filosofia;ERRO;"falha ao salvar: Data *
+deve ser igual ou antes de 16/12/2026 | deve ser igual ou antes de 16/12/2026"
+17/12/2026;História;ERRO;"falha ao salvar: Data *
+deve ser igual ou antes de 16/12/2026 | deve ser igual ou antes de 16/12/2026"
+17/12/2026;Matemática;ERRO;"falha ao salvar: Data *
+deve ser igual ou antes de 16/12/2026 | deve ser igual ou antes de 16/12/2026"

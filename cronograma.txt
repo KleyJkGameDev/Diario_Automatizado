@@ -1,0 +1,17 @@
+Artes: Sexta-feira (3º horário)
+Ensino Religioso: Terça-feira (3º horário) e sexta-feira (4º horário)
+Filosofia: Quinta-feira (4º horário)
+Ciências: Quarta-feira (3º e 4º horário) e sexta-feira (1º horário)
+Geografia: Terça-feira (1º e 2º horário) e sexta-feira (2º Horário)
+História: Quarta-feira (2º horário) e quinta-feira (3º horário)
+Português: Segunda-feira (3º e 4º horário) e terça-feira (4º e 5º horário)
+Matemática: Segunda-feira (1º e 2º horário) e quinta-feira (1º e 2º)
+
+# weekday(): segunda=0 ... sexta=4  ->  lista de (componente, [aulas])
+HORARIO = {
+    0: [("Matemática", [1, 2]), ("Língua Portuguesa", [3, 4])],
+    1: [("Geografia", [1, 2]), ("Ensino Religioso", [3]), ("Língua Portuguesa", [4, 5])],
+    2: [("História", [1, 2]), ("Ciências", [3, 4])],
+    3: [("Matemática", [1, 2]), ("História", [3]), ("Filosofia", [4])],
+    4: [("Ciências", [1]), ("Geografia", [2]), ("Arte", [3]), ("Ensino Religioso", [4])],
+}

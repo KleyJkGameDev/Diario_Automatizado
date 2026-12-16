@@ -1,0 +1,28 @@
+data;disciplina;descricao;status;detalhe
+06/11/2026;Ensino Religioso;Trabalho individual;OK;
+06/11/2026;Ensino Religioso;Trabalho individual;PULADO;já existe
+09/11/2026;Matemática;Trabalho individual;OK;
+06/11/2026;Ensino Religioso;Trabalho individual;PULADO;já existe
+09/11/2026;Matemática;Trabalho individual;PULADO;já existe
+10/11/2026;Língua Portuguesa;Prova avaliativa;OK;
+11/11/2026;História;Trabalho individual;OK;
+12/11/2026;Filosofia;Trabalho escrito;OK;
+13/11/2026;Arte;Trabalho prático;OK;
+17/11/2026;Geografia;Apresentação oral;OK;
+18/11/2026;Ciências;Trabalho escrito;OK;
+23/11/2026;Matemática;Prova objetiva;OK;
+24/11/2026;Língua Portuguesa;Prova objetiva;OK;
+25/11/2026;História;Prova objetiva;OK;
+26/11/2026;Filosofia;Prova objetiva;OK;
+27/11/2026;Arte;Apresentação oral;OK;
+01/12/2026;Geografia;Prova objetiva;OK;
+02/12/2026;Ciências;Prova objetiva;OK;
+04/12/2026;Ensino Religioso;Prova objetiva;OK;
+08/12/2026;Geografia;Prova avaliativa;OK;
+09/12/2026;História;Prova avaliativa;OK;
+10/12/2026;Filosofia;Trabalho escrito;OK;
+11/12/2026;Arte;Atividade individual e prova objetiva;OK;
+14/12/2026;Matemática;Prova objetiva;OK;
+15/12/2026;Ensino Religioso;Trabalho individual;OK;
+15/12/2026;Língua Portuguesa;Prova objetiva;OK;
+16/12/2026;Ciências;Prova objetiva;OK;

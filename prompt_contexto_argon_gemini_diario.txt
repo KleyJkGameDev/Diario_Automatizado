@@ -1,0 +1,406 @@
+PROMPT MESTRE PARA ARGON GEMINI — DEPURAÇÃO DA AUTOMAÇÃO PLAYWRIGHT DO DIÁRIO ESCOLAR
+
+INSTRUÇÕES DE USO
+1. Anexe ao Argon Gemini os arquivos de código e diagnóstico listados abaixo, EXCETO estado_login.json.
+2. Cole todo este documento como prompt principal.
+3. Peça para o modelo ler integralmente os arquivos anexados antes de propor mudanças. Não aceite uma resposta baseada apenas nos trechos de log.
+4. IMPORTANTE: o arquivo HTML correto para a tela de registro é “Texto colado(1).txt” (ou seu equivalente “Texto colado (1).txt”), cujo título é “Registros de conteúdos por componente curricular”. Há também um HTML anterior chamado “Texto colado.txt”, de outra página (“Planos de ensino por componente curricular”); não confunda as duas páginas.
+5. NÃO anexe estado_login.json. Ele contém cookie válido de sessão. Antes de anexar o HTML à IA, remova valores de csrf-token/authenticity_token, nome, e-mail, IDs pessoais, URLs assinadas e outros dados privados que não sejam necessários à análise.
+
+======================================================================
+PAPEL QUE VOCÊ DEVE ASSUMIR
+======================================================================
+Atue como engenheiro sênior de automação de navegador com Python, Playwright Sync API, HTML, JavaScript, jQuery, Select2 antigo (campo oculto com data-elements), formulários Rails e depuração de requisições AJAX. Faça uma análise de causa-raiz, não uma sequência de palpites.
+
+Você deve trabalhar sobre os arquivos fornecidos, entender o fluxo completo, corrigir o script e entregar um arquivo Python FINAL que possa substituir o script atual. Não basta listar ideias ou mandar trechos soltos. Preserve todo o comportamento de negócio do programa que não esteja relacionado ao defeito.
+
+Não alegue ter testado o sistema real ou autenticado se você não tiver efetivamente executado esse teste. Diferencie claramente: (a) análise estática feita no código, (b) testes locais possíveis, (c) teste real no diário que depende da sessão e do navegador do usuário.
+
+======================================================================
+OBJETIVO PRINCIPAL
+======================================================================
+Corrigir definitivamente a automação que lança registros de conteúdos/atividades no sistema:
+https://idiario.semed.bacabal.ma.gov.br/
+
+O script deve abrir a página “Registros de conteúdos por componente curricular”, selecionar a disciplina correta, preencher a data, carregar e marcar exatamente os conteúdos esperados para aquela disciplina, preencher o campo “Registro de atividades e metodologia” e salvar o registro pelo formulário normal do sistema.
+
+O erro central atual ocorre depois de abrir a página /registros-de-conteudos-por-disciplina/novo e selecionar a disciplina. O script espera encontrar IDs como #content_record_130499 (Ensino Religioso) ou #content_record_130491 (Geografia), mas a lista visível não é atualizada como esperado. O programa falha nessa etapa e, por isso, nem chega ao preenchimento do campo de atividades/metodologia nem ao salvamento.
+
+A correção precisa resolver o fluxo de seleção/carregamento da disciplina e conteúdos, e não apenas aumentar timeouts.
+
+======================================================================
+ARQUIVOS DE ENTRADA A EXAMINAR
+======================================================================
+Use os arquivos anexados se estiverem disponíveis:
+
+1. registro_conteudo.py
+   - Script original da automação. É a fonte do planejamento, dos IDs de conteúdo, da geração dos textos e do fluxo de gravação.
+
+2. registro_conteudo_corrigido.py
+   - Uma versão alterada anteriormente. Verifique se corresponde à versão que o usuário realmente executa.
+
+3. registro_conteudo_corrigido_v2.py
+   - Versão intermediária que pode conter diagnóstico antigo e defeituoso.
+
+4. registro_conteudo_corrigido_v3.py
+   - Versão intermediária mais recente entregue anteriormente. Inspecione seu conteúdo real; não presuma que foi executada só porque foi criada.
+
+5. Texto colado(1).txt
+   - HTML da tela CERTA: “Registros de conteúdos por componente curricular”. Este é o HTML principal para analisar seletores, campos e estrutura do formulário.
+
+6. Texto colado.txt
+   - HTML da tela “Planos de ensino por componente curricular”, que é OUTRA funcionalidade. Só deve ser usado como comparação para não confundir telas.
+
+7. log.csv
+   - Registro de erros das tentativas anteriores.
+
+8. plano.csv
+   - Plano gerado, com datas, disciplinas, IDs dos conteúdos e textos de atividades. Use-o para conferir que a parte de planejamento deve ser preservada.
+
+NÃO peça nem use estado_login.json como material para enviar à IA. O programa precisa continuar usando esse arquivo localmente, mas ele contém cookie/sessão autenticada.
+
+Se algum dos arquivos não estiver anexado ou estiver truncado, informe exatamente qual está faltando. Não invente conteúdo que não foi fornecido.
+
+======================================================================
+AMBIENTE E COMO O PROGRAMA É USADO
+======================================================================
+- Sistema operacional do usuário: Windows, com shell que mostra caminhos como D:/Diario_Automatizado.
+- Diretório do projeto: D:/Diario_Automatizado.
+- Linguagem: Python.
+- Automação: Playwright Sync API, Chromium.
+- O diário tem interface em português, HTML legado com jQuery e Select2 em campos ocultos.
+- URL base definida no código: variável de ambiente DIARIO_URL; padrão https://idiario.semed.bacabal.ma.gov.br/.
+- Arquivo local de sessão: estado_login.json. Não incluir seus valores em logs ou respostas.
+- O programa gera plano.csv e registra resultados em log.csv.
+- Parâmetros CLI disponíveis no script original: --login, --execute, --headed, --limit e --ate.
+- Sem --execute, o programa deve ser DRY-RUN e não deve salvar nada.
+- --execute permite salvar realmente no sistema.
+- --limit N limita a quantidade de registros tentados/criados conforme a lógica atual.
+- --headed abre o Chromium visível para acompanhar o teste.
+- --login abre o navegador para autenticação e grava o storage state local.
+
+O usuário executou repetidamente comandos como:
+python registro_conteudo_corrigido.py --execute --limit 2 --headed
+
+ATENÇÃO À DISCREPÂNCIA DE NOMES: na resposta anterior foi disponibilizado o nome registro_conteudo_corrigido_v3.py, mas o comando do usuário continuou chamando registro_conteudo_corrigido.py, sem “_v3”. A saída mais recente também apresenta uma mensagem de diagnóstico que parece pertencer a uma implementação anterior. Antes de qualquer conclusão, compare os arquivos e confirme precisamente qual código gera cada mensagem. Não diga que a versão v3 falhou sem verificar que ela foi realmente executada. Na solução final, use um nome canônico e único, por exemplo registro_conteudo_final.py, e mostre o comando exato que chama esse arquivo.
+
+======================================================================
+ERROS OBSERVADOS
+======================================================================
+Primeira tentativa com o script original:
+
+ERRO Ensino Religioso 18/08/2026 -> Page.wait_for_selector: Timeout 12000ms exceeded.
+Call log:
+  - waiting for locator("#content_record_130499") to be visible
+
+Versão intermediária:
+
+133 registros planejados (até 26/10/2026). Veja plano.csv
+180 registros já existentes encontrados (serão pulados).
+ERRO Ensino Religioso 18/08/2026 -> lista de conteúdos não carregou para a disciplina Ensino Religioso (ID 19); erro original: Page.wait_for_selector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator("#content_record_130499")
+; diagnóstico: {"falha_ao_obter_diagnostico": "Page.evaluate: TypeError: Cannot read properties of undefined (reading 'length') ..."}
+ERRO Geografia 18/08/2026 -> lista de conteúdos não carregou para a disciplina Geografia (ID 17); erro original: Page.wait_for_selector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator("#content_record_130491")
+; diagnóstico: {"falha_ao_obter_diagnostico": "Page.evaluate: TypeError: Cannot read properties of undefined (reading 'length') ..."}
+
+O erro secundário “Cannot read properties of undefined (reading 'length')” é uma falha no próprio código de diagnóstico e não pode esconder o erro principal. Reescreva o diagnóstico com verificações de null/undefined e sem supor que todo campo é um <select> tradicional ou que determinadas propriedades sempre existem.
+
+O fato de o log conter o arquivo antigo no comando é relevante: conferir os nomes dos scripts e garantir que o código corrigido entregue é exatamente o que o usuário executa.
+
+======================================================================
+ESTRUTURA CONFIRMADA NO HTML CORRETO
+======================================================================
+O documento HTML correto tem:
+- Título: “Registros de conteúdos por componente curricular”.
+- Formulário: id="new_discipline_content_record".
+- action do formulário: "/registros-de-conteudos-por-disciplina".
+- A tela de criação é acessada por "/registros-de-conteudos-por-disciplina/novo".
+
+Seletores mostrados no HTML:
+
+1. Disciplina:
+   #discipline_content_record_discipline_id
+   É um input oculto (type="hidden") com class="select2 required". Não é um elemento <select> convencional. Tem atributo data-elements com as disciplinas disponíveis e valor inicial 18. O valor inicial 18 corresponde a Arte (EJAI).
+
+2. Data:
+   #discipline_content_record_content_record_attributes_record_date
+   Campo de texto com máscara de data e formato visual DD/MM/AAAA. No HTML recebido, estava com data inicial 26/10/2026.
+
+3. Campo de texto da atividade/metodologia:
+   #discipline_content_record_content_record_attributes_daily_activities_record
+   É um <textarea> dentro do formulário. Este é o campo que precisa ser preenchido com r["atividade"]. O script atual chama esse campo de SEL_ATIV.
+
+4. Lista de conteúdos:
+   #contents-list
+   É uma lista <ul class="list-group checked-list-box"> com elementos <li>.
+
+5. Estrutura de cada conteúdo renderizado no HTML:
+   <li class="list-group-item manual" style="display: flex;" id="content_record_ID">
+       <input type="checkbox"
+              name="discipline_content_record[content_record_attributes][content_ids][]"
+              value="ID"
+              hidden="hidden"
+              data-content_description="DESCRIÇÃO" />
+       <span>DESCRIÇÃO</span>
+   </li>
+
+Observações importantes:
+- Os itens iniciais no HTML fornecido são somente os três conteúdos de Arte (EJAI), IDs 130461, 130462 e 130463.
+- No mesmo HTML, o input de disciplina tem valor 18 (Arte) e `window.state.current_discipline` indica Arte (EJAI). Isso explica por que a lista inicial pertence a Arte: o formulário inicia na disciplina/perfil atual.
+- `window.state.available_disciplines` inclui os componentes: Arte ID 18, Ciências ID 15, Ensino Religioso ID 19, Filosofia ID 21, Geografia ID 17, História ID 16, Língua Portuguesa ID 13 e Matemática ID 14.
+- Ao selecionar outra disciplina, o script deve garantir que a tela realmente atualizou `#contents-list` para a disciplina selecionada. Apenas alterar o `.value` do input hidden não é prova suficiente de que o handler da interface foi executado.
+- Na página há referências a estes JavaScripts: `/assets/list-contents-c00629c9f51a04d0e648a6e2165d3f46ca89a3acc6e6ec34f7c311e3ec7e2f5a.js` e `/assets/views/discipline_content_records/form-848f4bd1150f9924792c1a77a80ecbbdcd46634a446f1ca0c7770acf133aa9ac.js`. O HTML só contém as referências, não o conteúdo desses arquivos JS. Se os arquivos JS não forem fornecidos nem puderem ser analisados de forma autorizada, diga que os handlers internos não foram verificados; não invente o que fazem.
+- O `data-elements` é JSON dentro de atributo HTML (entidades HTML podem estar escapadas). Evite interpretar isso manualmente de forma frágil se houver uma API Select2 ou interação real mais confiável.
+
+======================================================================
+MARCADORES / SELETORES NO CÓDIGO PYTHON ORIGINAL
+======================================================================
+O script usa:
+
+BASE = os.environ.get("DIARIO_URL", "https://idiario.semed.bacabal.ma.gov.br/").rstrip("/")
+STATE = "estado_login.json"
+SEL_DISC = "#discipline_content_record_discipline_id"
+SEL_DATA = "#discipline_content_record_content_record_attributes_record_date"
+SEL_ATIV = "#discipline_content_record_content_record_attributes_daily_activities_record"
+
+O fluxo original na função lancar(page, r) é, em linhas gerais:
+1. Ir para BASE + "/registros-de-conteudos-por-disciplina/novo".
+2. Esperar o campo de data.
+3. Selecionar a disciplina via set_select2(page, SEL_DISC, r["disc_id"]).
+4. Preencher a data em DD/MM/AAAA e disparar change.
+5. Tirar o foco do datepicker clicando no campo de atividades.
+6. Esperar cada `#content_record_{id}` definido em r["conteudos"] aparecer.
+7. Clicar no span de cada conteúdo para marcar; o checkbox interno é oculto.
+8. Confirmar que a lista de checkboxes marcados corresponde exatamente aos IDs esperados.
+9. Preencher SEL_ATIV com r["atividade"].
+10. Clicar no botão de submit `input[type=submit][value=Salvar]`.
+11. Esperar a conclusão e verificar erros/sucesso.
+
+O defeito acontece principalmente no passo 6. Como o fluxo para antes do passo 9, o textarea de atividades/metodologia fica vazio. Não trate isso como problema isolado de `page.fill` a menos que o diagnóstico prove que o campo é o defeito real.
+
+======================================================================
+PLANEJAMENTO QUE DEVE SER PRESERVADO
+======================================================================
+O script gera registros pedagógicos de 18/08/2026 a 27/10/2026. No teste mostrado, o plano foi gerado até 26/10/2026. A data final padrão é hoje, a menos que --ate seja fornecido.
+
+Configurações relevantes no código original:
+- INICIO = 18/08/2026.
+- FIM = 27/10/2026.
+- Feriados/dias sem aula tratados pelo script: 07/09/2026, 12/10/2026 e 13/10/2026 (o Dia do Professor de 15/10 foi transferido para 13/10, segundo comentário do próprio programa).
+- O horário semanal é modelado por weekday():
+  Segunda: Matemática em [1,2], Língua Portuguesa em [3,4].
+  Terça: Geografia em [1,2], Ensino Religioso em [3], Língua Portuguesa em [4,5].
+  Quarta: História em [1,2], Ciências em [3,4].
+  Quinta: Matemática em [1,2], História em [3], Filosofia em [4].
+  Sexta: Ciências em [1], Geografia em [2], Arte em [3], Ensino Religioso em [4].
+- O script calcula avaliações e períodos de ensino, revisão e consolidação, gera texto para o campo de atividades/metodologia e distribui IDs de conteúdo por período.
+- Há comentários e regras específicas para Arte, incluindo `GRUPOS_MANUAL = {"Arte": [[0, 1], [2], [0, 1, 2]]}`.
+- Não altere essas regras pedagógicas, disciplinas, datas, descrição das aulas ou conteúdos para tentar corrigir o Playwright. Só mude a lógica de navegação, seleção, sincronização, marcação, diagnóstico e gravação quando necessário.
+- O programa imprime a quantidade de registros planejados e o total de registros já encontrados; faz skip com base no par (disciplina, data). Preserve a idempotência: não duplicar registros existentes.
+
+Mapeamento de disciplinas e conteúdo declarado no script:
+
+Língua Portuguesa (disc_id 13):
+- 130447 — Gêneros literários (crônicas e fábulas)
+- 130448 — Regras gerais de acentuação gráfica
+- 130449 — Termos essenciais da oração (identificação de sujeito e predicado)
+
+Arte (disc_id 18):
+- 130461 — O artesanato local e o uso de materiais simples da região (barro, palha, reciclados)
+- 130462 — Introdução à modelagem tridimensional básica
+- 130463 — O teatro como contação de histórias e expressão corporal elemental.
+
+Ciências (disc_id 15):
+- 130472 — O meio ambiente local e a ação humana
+- 130473 — O problema do lixo nas cidades
+- 126856 — Coleta seletiva e reciclagem
+- 130474 — A política simplificada dos 3R's (Reduzir, Reutilizar, Reciclar).
+
+História (disc_id 16):
+- 130481 — O conceito de cidadania (o que significa ser cidadão)
+- 130482 — Breve noção sobre Direitos Humanos
+- 130483 — Direitos sociais básicos expressos na lei (Educação, Saúde, Trabalho)
+- 130484 — Regras de convivência e deveres civis.
+
+Geografia (disc_id 17):
+- 130491 — O Brasil no mapa: distinção básica entre Município, Estado e País
+- 130492 — As grandes Regiões do Brasil (Norte, Nordeste, Centro-Oeste, Sudeste e Sul)
+- 130493 — Noções simples de migração (êxodo rural, busca por emprego).
+
+Ensino Religioso (disc_id 19):
+- 130499 — Princípios éticos básicos compartilhados por diferentes tradições
+- 130500 — A Declaração Universal dos Direitos Humanos no cotidiano.
+
+Filosofia (disc_id 21):
+- 130506 — Noções de Ética e Moral aplicadas ao cotidiano do trabalhador
+- 130507 — A liberdade de escolha e a responsabilidade pelas consequências dos atos
+- 130508 — Princípios éticos na vida pública e o conceito de cidadania.
+
+Matemática (disc_id 14):
+- 130451 — Figuras planas e espaciais
+- 130452 — Medidas de comprimento, superficie (área e perímetro), volume e tempo
+- 130453 — Interpretação consolidada de gráficos e tabelas (média aritmética).
+
+Use o código-fonte fornecido como fonte definitiva para os nomes e IDs. Não invente, substitua, traduza ou “corrija” os IDs por conta própria.
+
+======================================================================
+HIPÓTESES QUE PRECISAM SER TESTADAS, NÃO ACEITAS AUTOMATICAMENTE
+======================================================================
+Investigue estas possibilidades e conclua com evidência do código/DOM:
+
+A. A chamada `set_select2` altera o valor do input hidden mas não aciona o evento exato que dispara a atualização de conteúdos.
+B. O Select2 instalado é uma versão antiga e usa API/eventos diferentes da versão moderna. Não assuma que `.select2('val', id)`, `.val(id).trigger('change')` ou um evento moderno específico funciona sem verificar.
+C. O formulário tem uma disciplina inicial (Arte), e os conteúdos de outra disciplina só são carregados por um handler no JavaScript da página.
+D. O handler depende do componente visual Select2, do texto/objeto selecionado, de um evento particular, ou de uma requisição XHR/AJAX que ainda não foi concluída.
+E. A lista chega a ser atualizada, mas um seletor errado ou uma condição de visibilidade incorreta impede o Playwright de encontrá-la.
+F. O diagnóstico em versões anteriores falha e encobre a causa-raiz porque tenta ler `.length` de uma propriedade undefined.
+G. O HTML anexado foi obtido de um perfil/disciplina diferente da disciplina testada. O estado inicial no HTML é Arte ID 18; isso não prova que o formulário não consiga selecionar outras disciplinas.
+H. Uma versão corrigida foi preparada, mas o usuário pode ainda estar chamando um nome de arquivo antigo. Diferencie execução do código e existência do arquivo.
+
+NÃO tome como solução final apenas:
+- aumentar timeout para 60 ou 120 segundos;
+- ignorar o erro e seguir adiante;
+- preencher somente o textarea sem selecionar conteúdo;
+- marcar conteúdo de uma disciplina diferente;
+- manipular o valor de um input hidden sem confirmar o estado visual/servidor;
+- reconstruir arbitrariamente o DOM da lista sem verificar o que o JavaScript do sistema espera e o que o backend aceita;
+- suprimir o diagnóstico de erro;
+- escrever um script inteiro novo que perca a lógica pedagógica existente.
+
+Uma reconstrução de `#contents-list` no DOM pode ser considerada apenas como último recurso, e somente se a análise demonstrar que a estrutura `li/input/name/value/data-content_description` coincide com o contrato esperado pelo servidor e se o teste confirmar que o backend realmente grava os IDs. Dê preferência a acionar corretamente o fluxo normal da interface e os handlers próprios do sistema.
+
+======================================================================
+O QUE VOCÊ DEVE FAZER (PASSO A PASSO)
+======================================================================
+1. Inspecione integralmente todos os scripts disponíveis e compare original, corrigido, v2 e v3. Identifique as diferenças reais, quais funções foram substituídas e qual versão gera cada mensagem de erro. Não confie só no nome do arquivo.
+
+2. Inspecione o HTML de registro. Confirme os IDs dos campos e o contrato dos nomes de input que são enviados pelo formulário Rails. Distinga essa página da tela de Plano de ensino.
+
+3. Localize no código Python a sequência exata que seleciona a disciplina, espera a lista, marca os checkboxes, preenche o textarea e salva.
+
+4. Explique a causa-raiz mais provável com evidências específicas do código/DOM. Separe o que está comprovado do que ainda requer observar as chamadas JS/AJAX na execução.
+
+5. Se houver acesso legítimo aos arquivos JS locais anexados ou possibilidade autorizada de analisá-los, investigue especificamente:
+   - o handler de mudança de disciplina;
+   - como `#contents-list` é esvaziado e repovoado;
+   - que URL/endpoint é consultado para carregar conteúdos, se aplicável;
+   - qual payload e quais eventos são esperados;
+   - como checkbox oculto e span estão associados ao clique;
+   - se existe evento `change`, `select2-selecting`, `select2:select`, outro evento legado ou um evento do app.
+   Se os assets JS não estiverem disponíveis, não invente seus detalhes. Adicione instrumentação temporária no Playwright para coletar requests/responses e console errors, com URL, status HTTP e corpo/resumo seguro, sem imprimir cookies, CSRF, cabeçalhos de autenticação ou dados pessoais.
+
+6. Corrija a seleção de disciplina usando o método comprovadamente adequado para a implementação presente no site. Se necessário, interaja com o controle Select2 visível como um usuário faria. No mínimo, depois da seleção, confira separadamente:
+   - valor do input hidden;
+   - texto/seleção exibido na interface (quando disponível);
+   - se o evento que muda a disciplina realmente ocorreu;
+   - se a lista corresponde ao conteúdo da disciplina escolhida;
+   - se a requisição AJAX terminou ou falhou, quando houver AJAX.
+
+7. Ajuste a espera. Esperar apenas o valor do campo não significa que o DOM de conteúdos atualizou. Aguarde uma condição verificável e relacionada à disciplina. Não dependa só de `networkidle` se o site tiver solicitações permanentes ou se a lista atualizar por evento assíncrono. Evite sleeps longos fixos quando uma condição objetiva é possível.
+
+8. Reescreva `diagnostico_conteudos` para ser robusto e nunca ser a origem de um segundo crash. O resultado deve, quando disponível, conter:
+   - URL e título atuais;
+   - ID do formulário;
+   - valor e tipo do input de disciplina;
+   - texto selecionado pelo Select2;
+   - IDs/descrições presentes em `#contents-list`;
+   - IDs esperados para o registro atual;
+   - quais desses IDs existem, estão visíveis e têm input;
+   - quais checkboxes estão marcados;
+   - mensagens de validação/flash;
+   - erros JavaScript da página;
+   - chamadas de rede relevantes e status, sem segredos.
+   Cada acesso a propriedades possivelmente ausentes deve tratar null/undefined. O diagnóstico deve continuar útil mesmo se o Select2 ou jQuery não existir.
+
+9. Antes de marcar cada item, garantir que ele pertence à disciplina atual. Após marcar, conferir que os IDs marcados são EXATAMENTE os IDs esperados para aquele registro, sem extras. Não permitir que os itens antigos de Arte permaneçam marcados ao lançar outra disciplina.
+
+10. Preencher o textarea `#discipline_content_record_content_record_attributes_daily_activities_record` com `r["atividade"]`. Verificar por leitura posterior que o valor efetivamente ficou preenchido e corresponde ao texto esperado (ou equivalência exata definida pelo código). Não digitar o texto da atividade no campo de data ou em outro campo.
+
+11. Salvar pelo formulário normal. Detectar sucesso com um indicador confiável da aplicação (redirecionamento para lista, mensagem de sucesso, ou registro visível). Não considerar sucesso apenas porque o clique no botão ocorreu. Verificar erros de validação no HTML após a submissão.
+
+12. Garantir comportamento seguro em caso de falha:
+   - não submeter se disciplina, data, conteúdos ou atividade não estiverem validados;
+   - produzir screenshot e diagnóstico JSON em falha;
+   - registrar em log.csv a data, disciplina, status e detalhe;
+   - evitar continuar lançando dezenas de registros se o erro for sistêmico, por exemplo, disciplina sem atualização ou lista incompatível;
+   - não apagar registros existentes nem alterar dados fora do formulário de lançamento.
+
+13. Preservar a funcionalidade atual de skip de registros existentes para evitar duplicações. Confirmar que a normalização de nomes de disciplina remove corretamente “(EJAI)” e que o par usado para comparar é disciplina normalizada + data DD/MM/AAAA. Não mexer nessa lógica sem explicar a necessidade.
+
+14. Validar a lógica sem autenticação, quando possível:
+   - `python -m py_compile registro_conteudo_final.py` deve passar;
+   - o modo DRY-RUN deve gerar plano.csv sem enviar o formulário;
+   - testes unitários simples devem verificar que os IDs esperados são os configurados para cada disciplina e que atividades são string não vazia;
+   - qualquer teste que submeta de verdade deve estar claramente separado e usar apenas `--limit 1` inicialmente.
+
+15. Gere um arquivo final único chamado `registro_conteudo_final.py`, pronto para ser baixado/copiar para D:/Diario_Automatizado. Não diga que esse arquivo foi testado na aplicação real, a menos que realmente tenha sido possível fazê-lo.
+
+======================================================================
+CRITÉRIOS DE ACEITAÇÃO
+======================================================================
+A solução só deve ser considerada pronta para teste manual quando satisfizer tudo abaixo:
+
+[ ] Mantém todas as regras de geração de plano, datas, horários, avaliações, distribuição de conteúdos e textos pedagógicos originais.
+[ ] Abre `/registros-de-conteudos-por-disciplina/novo` e confirma que está no formulário `new_discipline_content_record`.
+[ ] Seleciona realmente a disciplina planejada, sem depender somente de mudar o value do input hidden.
+[ ] Para Ensino Religioso ID 19, carrega/seleciona os conteúdos definidos para Ensino Religioso, por exemplo 130499 e/ou 130500 conforme o registro daquele dia, sem deixar opções de Arte selecionadas.
+[ ] Para Geografia ID 17, carrega/seleciona 130491, 130492 ou 130493 conforme plano daquele dia.
+[ ] Não exige que todos os conteúdos da disciplina sejam selecionados se o registro específico pedir apenas um subconjunto; deve marcar exclusivamente r["conteudos"].
+[ ] Valida a data em DD/MM/AAAA.
+[ ] Preenche corretamente o campo de atividades/metodologia.
+[ ] Confirma os checkboxes marcados e bloqueia o submit caso haja divergência.
+[ ] Envia o formulário normal e confirma o resultado do servidor.
+[ ] Em caso de falha, gera diagnóstico legível e não falha dentro do próprio código de diagnóstico.
+[ ] O comando de execução usa exatamente o nome do arquivo final entregue.
+[ ] O programa não imprime nem expõe cookies, tokens CSRF ou segredos.
+
+======================================================================
+FORMATO EXIGIDO DA SUA RESPOSTA
+======================================================================
+Entregue todos estes itens, nesta ordem:
+
+A. CAUSA-RAIZ
+Explique de forma técnica, objetiva e comprovada por referência ao código/HTML. Separe fatos confirmados de hipóteses que dependem de captura ao vivo.
+
+B. ARQUIVO FINAL
+Crie/disponibilize o arquivo completo `registro_conteudo_final.py`. Não entregue só trechos. O arquivo deve conter todo o script e preservar a lógica pedagógica original. Se a plataforma não permitir gerar arquivo, devolva código integral e indique claramente que é o código completo.
+
+C. MUDANÇAS
+Liste brevemente as funções alteradas e o motivo de cada alteração. Diferencie mudanças de diagnóstico das mudanças que realmente corrigem o fluxo.
+
+D. TESTES REALIZADOS
+Relate exatamente quais testes foram executados (compilação, testes unitários, dry-run). Não alegue lançamento real se não foi executado com sessão autenticada.
+
+E. COMANDOS EXATOS
+Forneça comandos copiáveis para o usuário:
+- validação de sintaxe;
+- dry-run sem salvar;
+- teste real de um único registro em navegador visível.
+Use o nome `registro_conteudo_final.py` nos comandos. Não use nomes antigos como `registro_conteudo_corrigido.py` inadvertidamente.
+
+Comandos desejados (ajuste apenas se o código justificar outra sintaxe):
+python -m py_compile registro_conteudo_final.py
+python registro_conteudo_final.py
+python registro_conteudo_final.py --execute --limit 1 --headed
+
+F. PLANO DE DEPURAÇÃO SE O TESTE REAL AINDA FALHAR
+Inclua os nomes dos arquivos diagnósticos que serão gerados, o que devem conter e qual parte do log o usuário deve compartilhar. Oriente explicitamente que não compartilhe `estado_login.json`, cookies, tokens CSRF ou capturas com segredos. O diagnóstico precisa permitir saber se falhou a seleção da disciplina, a chamada AJAX, o render da lista, a marcação, o preenchimento do textarea ou a validação do backend.
+
+======================================================================
+RESTRIÇÕES IMPORTANTES
+======================================================================
+- Não acesse nem tente reutilizar cookies, credenciais, CSRF tokens ou dados de sessão que estejam em arquivos anexados.
+- Não inclua nomes, e-mails, IDs de usuário ou tokens de autenticação presentes no HTML na resposta final.
+- Não altere configurações escolares, conteúdos, calendário ou registros existentes.
+- Não envie o formulário durante testes unitários/dry-run.
+- Não substitua IDs oficiais por aproximações nem selecione conteúdo de outra disciplina.
+- Não esconda erros nem transforme falhas em falso sucesso.
+- Não presuma que o HTML inicial representa o DOM após a seleção de outra disciplina.
+- Não afirme que uma técnica funciona por ser plausível: confira a estrutura enviada ou marque explicitamente que precisa ser testada no navegador.
+- Se concluir que uma técnica que já foi tentada é falha, explique exatamente por quê e use evidência, evitando repetir a mesma tentativa com timeout maior.
+- Faça o melhor esforço para resolver o defeito completo em uma única versão final, sem pedir repetidamente ao usuário informações que já foram fornecidas.
+
+COMECE AGORA: leia os arquivos anexados integralmente, compare as versões e entregue a correção final conforme o formato acima.
