@@ -1,0 +1,24 @@
+idiario-automacao/
+├── config.example/          # Templates seguros para publicar no GitHub
+│   ├── perfil.json
+│   ├── horario.csv
+│   ├── avaliacoes.csv
+│   └── planos_conteudo.json
+├── config/                  # Seu 4º período já configurado (ignorado no .gitignore)
+├── logs/                    # Logs CSV, plano gerado e screenshots de erro
+├── src/
+│   ├── core/
+│   │   ├── calendario.py    # Datas, feriados, limite automático min(hoje, fim) e detecção de dia não letivo/data futura
+│   │   ├── config_loader.py # Leitura e validação de JSON/CSV (suporte a --config-dir para múltiplas turmas)
+│   │   └── browser.py       # Playwright Sync API, espera AJAX e rastreamento XHR sem segredos
+│   ├── modules/
+│   │   ├── login.py
+│   │   ├── avaliacoes.py
+│   │   ├── notas.py
+│   │   ├── conteudos.py
+│   │   └── frequencia.py
+│   └── cli.py               # Menu interativo (DRY-RUN | --limit 1 | Completo) + CLI
+├── main.py
+├── requirements.txt
+├── .gitignore
+└── README.md

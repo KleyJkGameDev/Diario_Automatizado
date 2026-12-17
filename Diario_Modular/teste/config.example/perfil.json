@@ -1,0 +1,30 @@
+{
+  "base_url": "https://idiario.SEU-MUNICIPIO.gov.br",
+  "state_file": "estado_login.json",
+  "periodo": 4,
+  "step_id": 0,
+  "classroom_id": 0,
+  "grade_id": 0,
+  "test_setting_id": 1,
+  "inicio": "2026-10-29",
+  "fim": "2027-01-12",
+  "limite_data_hoje": true,
+  "nao_letivos": [
+    {
+      "data": "2026-11-02",
+      "motivo": "Finados"
+    },
+    {
+      "data": "2026-11-20",
+      "motivo": "Dia da Consciência Negra"
+    }
+  ],
+  "recessos": [
+    {
+      "inicio": "2026-12-23",
+      "fim": "2027-01-04",
+      "motivo": "Recesso escolar"
+    }
+  ],
+  "alunos_faltosos_ids": []
+}

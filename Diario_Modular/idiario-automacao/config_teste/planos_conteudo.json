@@ -1,0 +1,282 @@
+{
+  "Arte": {
+    "disc_id": 18,
+    "fixacao": "prática de criação e produção artística em sala",
+    "atividades": [
+      "Aula expositiva e dialogada de Arte relacionada ao cotidiano dos estudantes",
+      "Atividade prática e discussão orientada em grupo sobre os temas de Arte"
+    ],
+    "conteudos": [
+      {
+        "id": 200389,
+        "descricao": "Artes visuais: desenho, pintura, colagem e artesanato local"
+      },
+      {
+        "id": 200390,
+        "descricao": "Cultura popular maranhense: bumba meu boi, tambor de crioula, cacuriá e artesanato"
+      },
+      {
+        "id": 200391,
+        "descricao": "Música: ritmos, instrumentos e gêneros musicais brasileiros"
+      },
+      {
+        "id": 200392,
+        "descricao": "Teatro e expressão corporal: improvisação e dramatização de situações do cotidiano"
+      },
+      {
+        "id": 16182,
+        "descricao": "Patrimônio cultural material e imaterial"
+      },
+      {
+        "id": 200393,
+        "descricao": "Artistas e espaços culturais (museus, centros culturais, feiras)"
+      }
+    ]
+  },
+  "Ciências": {
+    "disc_id": 15,
+    "fixacao": "atividades de observação, registro e questões no caderno",
+    "atividades": [
+      "Aula expositiva e dialogada de Ciências relacionada ao cotidiano dos estudantes",
+      "Atividade prática e discussão orientada em grupo sobre os temas de Ciências"
+    ],
+    "conteudos": [
+      {
+        "id": 200369,
+        "descricao": "Pontos cardeais e orientação pela posição do Sol e da sombra"
+      },
+      {
+        "id": 200370,
+        "descricao": "Movimentos de rotação e translação da Terra: dia, noite e estações do ano"
+      },
+      {
+        "id": 200371,
+        "descricao": "A Lua: fases e periodicidade; calendários"
+      },
+      {
+        "id": 200372,
+        "descricao": "Microrganismos: fungos, bactérias e vírus; benefícios e riscos"
+      },
+      {
+        "id": 200373,
+        "descricao": "Prevenção de doenças: higiene, vacinação, saneamento básico e água potável"
+      },
+      {
+        "id": 200374,
+        "descricao": "Saúde coletiva e cuidado com o meio ambiente"
+      }
+    ]
+  },
+  "Ensino Religioso": {
+    "disc_id": 19,
+    "fixacao": "reflexão em grupo e registro escrito das ideias",
+    "atividades": [
+      "Aula expositiva e dialogada de Ensino Religioso relacionada ao cotidiano dos estudantes",
+      "Atividade prática e discussão orientada em grupo sobre os temas de Ensino Religioso"
+    ],
+    "conteudos": [
+      {
+        "id": 200394,
+        "descricao": "Diversidade religiosa e respeito às crenças e às não crenças"
+      },
+      {
+        "id": 200395,
+        "descricao": "Símbolos, espaços e ritos sagrados de diferentes tradições"
+      },
+      {
+        "id": 200396,
+        "descricao": "Tradição oral, mitos e narrativas sagradas nas culturas indígenas e afro-brasileiras"
+      },
+      {
+        "id": 200397,
+        "descricao": "Valores éticos nas tradições religiosas: respeito, solidariedade, paz e cuidado com a vida"
+      },
+      {
+        "id": 200398,
+        "descricao": "Liberdade de crença como direito e combate à intolerância religiosa"
+      }
+    ]
+  },
+  "Filosofia": {
+    "disc_id": 21,
+    "fixacao": "questões reflexivas e registro escrito de opiniões",
+    "atividades": [
+      "Aula expositiva e dialogada de Filosofia relacionada ao cotidiano dos estudantes",
+      "Atividade prática e discussão orientada em grupo sobre os temas de Filosofia"
+    ],
+    "conteudos": [
+      {
+        "id": 200408,
+        "descricao": "O conceito de Cidadania: da Grécia Antiga aos Direitos Humanos contemporâneos."
+      },
+      {
+        "id": 200409,
+        "descricao": "A conquista histórica dos direitos civis, políticos e sociais no Brasil."
+      },
+      {
+        "id": 200410,
+        "descricao": "Democracia, participação social e o papel do cidadão na fiscalização do poder público."
+      },
+      {
+        "id": 200411,
+        "descricao": "Diferença entre Ética (reflexão) e Moral (regras de conduta da sociedade)."
+      },
+      {
+        "id": 200412,
+        "descricao": "Alteridade: o reconhecimento e o respeito ao \"outro\" na sua diferença."
+      },
+      {
+        "id": 200413,
+        "descricao": "A filosofia do trabalho: o trabalho como realização humana versus exploração e alienação."
+      },
+      {
+        "id": 200414,
+        "descricao": "Ética no mundo digital: o impacto das redes sociais, fake news e inteligência artificial nas relações humanas."
+      }
+    ]
+  },
+  "Geografia": {
+    "disc_id": 17,
+    "fixacao": "atividades com mapas e questões no caderno",
+    "atividades": [
+      "Aula expositiva e dialogada de Geografia relacionada ao cotidiano dos estudantes",
+      "Atividade prática e discussão orientada em grupo sobre os temas de Geografia"
+    ],
+    "conteudos": [
+      {
+        "id": 188771,
+        "descricao": "Paisagens naturais e paisagens transformadas pela ação humana"
+      },
+      {
+        "id": 200376,
+        "descricao": "Campo e cidade: trabalho, modos de vida e relações entre eles"
+      },
+      {
+        "id": 200377,
+        "descricao": "Vegetação e biomas brasileiros, com destaque para Cerrado, Amazônia e Cocais no Maranhão"
+      },
+      {
+        "id": 200378,
+        "descricao": "Problemas ambientais no entorno da escola e da moradia: lixo, queimadas, desmatamento"
+      },
+      {
+        "id": 200379,
+        "descricao": "Conservação ambiental e consumo consciente"
+      },
+      {
+        "id": 200380,
+        "descricao": "Leitura de mapas e uso de legendas"
+      }
+    ]
+  },
+  "História": {
+    "disc_id": 16,
+    "fixacao": "questões de compreensão e discussão em grupo",
+    "atividades": [
+      "Aula expositiva e dialogada de História relacionada ao cotidiano dos estudantes",
+      "Atividade prática e discussão orientada em grupo sobre os temas de História"
+    ],
+    "conteudos": [
+      {
+        "id": 200383,
+        "descricao": "A história como construção humana: sujeitos, fontes e memória A história como construção humana: sujeitos, fontes e memória"
+      },
+      {
+        "id": 200384,
+        "descricao": "Migrações: motivações e consequências no Brasil e no Maranhão"
+      },
+      {
+        "id": 200385,
+        "descricao": "Diversidade cultural: contribuições das culturas indígenas, africanas e dos migrantes"
+      },
+      {
+        "id": 200386,
+        "descricao": "Cidadania como conquista histórica; direitos humanos e respeito à diversidade"
+      },
+      {
+        "id": 200387,
+        "descricao": "Patrimônio material e imaterial (festas, saberes, lugares), com destaque para o patrimônio maranhense"
+      }
+    ]
+  },
+  "Língua Portuguesa": {
+    "disc_id": 13,
+    "fixacao": "exercícios de interpretação, escrita e análise de frases",
+    "atividades": [
+      "Aula expositiva e dialogada de Língua Portuguesa relacionada ao cotidiano dos estudantes",
+      "Atividade prática e discussão orientada em grupo sobre os temas de Língua Portuguesa"
+    ],
+    "conteudos": [
+      {
+        "id": 200351,
+        "descricao": "Leitura e interpretação de textos de diferentes gêneros (contos, crônicas, notícias, cartas, receitas, textos instrucionais)"
+      },
+      {
+        "id": 200352,
+        "descricao": "Ideia central, informações explícitas e implícitas"
+      },
+      {
+        "id": 200353,
+        "descricao": "Gênero narrativo: personagens, enredo, tempo, espaço e narrador"
+      },
+      {
+        "id": 200354,
+        "descricao": "Pontuação: ponto final, interrogação, exclamação, vírgula em enumerações e discurso direto"
+      },
+      {
+        "id": 200355,
+        "descricao": "Ortografia: palavras de uso frequente (uso de s/z, c/ç, g/j, h inicial)"
+      },
+      {
+        "id": 200356,
+        "descricao": "Pronomes pessoais, possessivos e demonstrativos como recurso de coesão"
+      },
+      {
+        "id": 200357,
+        "descricao": "Concordância nominal e verbal básica"
+      },
+      {
+        "id": 200358,
+        "descricao": "Produção de texto: narrativa e relato pessoal; revisão e reescrita"
+      }
+    ]
+  },
+  "Matemática": {
+    "disc_id": 14,
+    "fixacao": "resolução de exercícios e situações-problema",
+    "atividades": [
+      "Aula expositiva e dialogada de Matemática relacionada ao cotidiano dos estudantes",
+      "Atividade prática e discussão orientada em grupo sobre os temas de Matemática"
+    ],
+    "conteudos": [
+      {
+        "id": 200362,
+        "descricao": "Frações: representação, leitura e comparação (metade, terça parte, quarta parte, décimos)"
+      },
+      {
+        "id": 200363,
+        "descricao": "Números decimais: leitura, escrita, comparação e relação com frações e com o sistema monetário"
+      },
+      {
+        "id": 200364,
+        "descricao": "Adição e subtração com números decimais; situações-problema com dinheiro"
+      },
+      {
+        "id": 200365,
+        "descricao": "Medidas de comprimento (m, cm, km), massa (g, kg) e capacidade (ml, L)"
+      },
+      {
+        "id": 200366,
+        "descricao": "Medidas de tempo: horas, minutos, calendário, leitura de relógios"
+      },
+      {
+        "id": 200367,
+        "descricao": "Leitura e interpretação de tabelas e gráficos de colunas e de barras"
+      },
+      {
+        "id": 200368,
+        "descricao": "Resolução de problemas envolvendo as quatro operações no contexto do trabalho e da vida diária"
+      }
+    ]
+  }
+}

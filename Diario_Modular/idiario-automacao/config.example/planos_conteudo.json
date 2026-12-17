@@ -1,0 +1,20 @@
+{
+  "Matemática": {
+    "disc_id": 14,
+    "fixacao": "resolução de exercícios e situações-problema",
+    "atividades": [
+      "Problematização a partir de situações reais do cotidiano",
+      "Atividades práticas em grupo"
+    ],
+    "conteudos": [
+      {
+        "id": 100001,
+        "descricao": "Exemplo de conteúdo 1 (substituir pelo ID oficial do i-Diário)"
+      },
+      {
+        "id": 100002,
+        "descricao": "Exemplo de conteúdo 2 (substituir pelo ID oficial do i-Diário)"
+      }
+    ]
+  }
+}
