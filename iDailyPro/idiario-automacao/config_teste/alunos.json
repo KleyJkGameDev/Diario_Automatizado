@@ -1,0 +1,102 @@
+[
+  {
+    "seq": 1,
+    "student_id": 14306,
+    "nome": "Antonia Maria Souza Pereira"
+  },
+  {
+    "seq": 2,
+    "student_id": 8173,
+    "nome": "Flávio Correia Pinheiro"
+  },
+  {
+    "seq": 3,
+    "student_id": 14315,
+    "nome": "Francisca das Chagas Araújo"
+  },
+  {
+    "seq": 4,
+    "student_id": 14312,
+    "nome": "Francisco das Chagas Silva Oliveira"
+  },
+  {
+    "seq": 5,
+    "student_id": 8180,
+    "nome": "Irene Borba da Silva"
+  },
+  {
+    "seq": 6,
+    "student_id": 18001,
+    "nome": "Karliane de Paula Silva"
+  },
+  {
+    "seq": 7,
+    "student_id": 18779,
+    "nome": "MARCELINA SANTOS SILVA"
+  },
+  {
+    "seq": 8,
+    "student_id": 14330,
+    "nome": "Maria da Glória Silva de Sousa"
+  },
+  {
+    "seq": 9,
+    "student_id": 14331,
+    "nome": "Maria das Dores Cardoso Silva"
+  },
+  {
+    "seq": 10,
+    "student_id": 14308,
+    "nome": "Maria das Graças Gomes"
+  },
+  {
+    "seq": 11,
+    "student_id": 8189,
+    "nome": "Maria das Graças da Silva"
+  },
+  {
+    "seq": 12,
+    "student_id": 8193,
+    "nome": "Maria das Neves Silva de Sousa"
+  },
+  {
+    "seq": 13,
+    "student_id": 14309,
+    "nome": "Maria de Jesus Souza Maurício"
+  },
+  {
+    "seq": 14,
+    "student_id": 8199,
+    "nome": "Maria do Socorro Silva"
+  },
+  {
+    "seq": 15,
+    "student_id": 14332,
+    "nome": "Raimunda Barbosa da SIlva"
+  },
+  {
+    "seq": 16,
+    "student_id": 8210,
+    "nome": "Raimunda Gonçalves Nunes"
+  },
+  {
+    "seq": 17,
+    "student_id": 14299,
+    "nome": "Raimundo Nonato Monteiro"
+  },
+  {
+    "seq": 18,
+    "student_id": 8216,
+    "nome": "Rosa Maria da Conceição"
+  },
+  {
+    "seq": 19,
+    "student_id": 18983,
+    "nome": "ROSIMARY LIMA SOUSA"
+  },
+  {
+    "seq": 20,
+    "student_id": 8218,
+    "nome": "Welida Amancio da Silva"
+  }
+]

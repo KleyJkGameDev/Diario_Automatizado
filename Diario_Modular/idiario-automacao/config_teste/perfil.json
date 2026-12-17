@@ -1,0 +1,15 @@
+{
+  "base_url": "https://idiario.semed.bacabal.ma.gov.br",
+  "state_file": "estado_login.json",
+  "periodo": 4,
+  "step_id": 3664,
+  "classroom_id": 743,
+  "grade_id": 4,
+  "test_setting_id": 1,
+  "inicio": "2026-10-28",
+  "fim": "2027-01-12",
+  "limite_data_hoje": true,
+  "nao_letivos": [],
+  "recessos": [],
+  "alunos_faltosos_ids": []
+}

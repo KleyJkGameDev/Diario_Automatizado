@@ -1,0 +1,21 @@
+# Sessão autenticada e segredos (NUNCA versionar)
+estado_login.json
+.env
+
+# Dados reais da turma/escola (versione apenas config.example/)
+config/
+
+# Logs, relatórios baixados e capturas de erro
+logs/
+relatorios/
+*.png
+diag_*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+*.spec
